@@ -2,7 +2,7 @@
   "other-half-centre": {
     "source": "https://otherhalfbrewing.com/location/centre-street/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-11-21T17:32:35.598Z",
+    "checkedAt": "2026-11-22T17:50:13.230Z",
     "beers": {
       "double citra daydream": {
         "firstSeen": "2026-10-15T22:36:31.264Z",
@@ -273,7 +273,7 @@
   "other-half-rockefeller": {
     "source": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-11-21T17:32:38.593Z",
+    "checkedAt": "2026-11-22T17:50:16.061Z",
     "beers": {
       "snaps": {
         "firstSeen": "2026-10-15T22:36:33.470Z",
@@ -562,13 +562,17 @@
       "dorothy's new world lager": {
         "firstSeen": "2026-11-20T18:37:17.658Z",
         "kind": "addition"
+      },
+      "future fresh: nz05": {
+        "firstSeen": "2026-11-22T17:50:16.061Z",
+        "kind": "addition"
       }
     }
   },
   "eckhartbeer": {
     "source": "https://eckhartbeer.com/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-11-21T17:32:57.913Z",
+    "checkedAt": "2026-11-22T17:50:35.570Z",
     "beers": {
       "helles lager": {
         "firstSeen": "2026-10-15T22:36:40.044Z",
@@ -615,7 +619,7 @@
   "threes-gowanus": {
     "source": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-21T17:37:49.881Z",
+    "checkedAt": "2026-11-22T17:55:33.250Z",
     "beers": {
       "threes + cellarmaker grey area": {
         "firstSeen": "2026-10-15T23:16:51.643Z",
@@ -734,7 +738,7 @@
   "flagship": {
     "source": "https://flagshipbrewery.nyc/taproom-draft-list/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-21T17:37:29.034Z",
+    "checkedAt": "2026-11-22T17:55:12.370Z",
     "beers": {
       "flagship + porterhouse wolf hound nitro": {
         "firstSeen": "2026-10-15T23:14:05.463Z",
@@ -856,7 +860,7 @@
   "evil-twin": {
     "source": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-21T17:34:33.772Z",
+    "checkedAt": "2026-11-22T17:52:13.260Z",
     "beers": {
       "tgi oktober ’26": {
         "firstSeen": "2026-10-15T23:14:36.944Z",
@@ -1009,13 +1013,17 @@
       "purple rice lager": {
         "firstSeen": "2026-11-19T19:01:34.228Z",
         "kind": "addition"
+      },
+      "make it fruity vermillion dragon whisper": {
+        "firstSeen": "2026-11-22T17:52:13.260Z",
+        "kind": "addition"
       }
     }
   },
   "grimm": {
     "source": "https://grimmales.com/location/taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-21T17:34:38.022Z",
+    "checkedAt": "2026-11-22T17:52:17.805Z",
     "beers": {
       "grimm weisse": {
         "firstSeen": "2026-10-15T23:14:42.903Z",
@@ -1126,7 +1134,7 @@
   "kills-boro": {
     "source": "https://killsboro.com/online-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-21T17:37:37.231Z",
+    "checkedAt": "2026-11-22T17:55:20.948Z",
     "beers": {
       "protect ya' czech": {
         "firstSeen": "2026-10-15T23:14:45.429Z",
@@ -1201,7 +1209,7 @@
   "gunhillbrewing": {
     "source": "https://www.gunhillpublickhouse.com/drinks-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-21T17:37:45.242Z",
+    "checkedAt": "2026-11-22T17:55:28.814Z",
     "beers": {
       "gun hill ipa": {
         "firstSeen": "2026-10-15T23:16:06.761Z",
@@ -1284,7 +1292,7 @@
   "evil-twin-dumbo": {
     "source": "https://eviltwin.nyc/location/dumbo-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-21T17:36:55.527Z",
+    "checkedAt": "2026-11-22T17:54:36.860Z",
     "beers": {
       "greenhouse west coast pils conditioned on american oak foudre": {
         "firstSeen": "2026-10-15T23:14:40.647Z",
@@ -1412,6 +1420,22 @@
       },
       "black cat marlon": {
         "firstSeen": "2026-11-19T19:03:53.923Z",
+        "kind": "addition"
+      },
+      "make it fruity vermillion dragon whisper": {
+        "firstSeen": "2026-11-22T17:54:36.860Z",
+        "kind": "addition"
+      },
+      "et stay home 3 - frosty winter edition": {
+        "firstSeen": "2026-11-22T17:54:36.860Z",
+        "kind": "addition"
+      },
+      "continental breakfast sour - raspberry, cranberry yoghurt version": {
+        "firstSeen": "2026-11-22T17:54:36.860Z",
+        "kind": "addition"
+      },
+      "christmas eve at a new york city hotel room royal suite edition": {
+        "firstSeen": "2026-11-22T17:54:36.860Z",
         "kind": "addition"
       }
     }
