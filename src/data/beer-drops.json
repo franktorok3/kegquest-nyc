@@ -2,7 +2,7 @@
   "other-half-centre": {
     "source": "https://otherhalfbrewing.com/location/centre-street/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-11-25T19:57:21.041Z",
+    "checkedAt": "2026-11-26T19:37:47.444Z",
     "beers": {
       "double citra daydream": {
         "firstSeen": "2026-10-15T22:36:31.264Z",
@@ -275,13 +275,17 @@
       "more citra than all citra": {
         "firstSeen": "2026-11-24T20:40:12.134Z",
         "kind": "addition"
+      },
+      "wangies": {
+        "firstSeen": "2026-11-26T19:37:47.444Z",
+        "kind": "addition"
       }
     }
   },
   "other-half-rockefeller": {
     "source": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-11-25T19:57:24.875Z",
+    "checkedAt": "2026-11-26T19:37:48.946Z",
     "beers": {
       "snaps": {
         "firstSeen": "2026-10-15T22:36:33.470Z",
@@ -578,13 +582,17 @@
       "just a goat": {
         "firstSeen": "2026-11-23T22:03:27.983Z",
         "kind": "addition"
+      },
+      "vienna lager": {
+        "firstSeen": "2026-11-26T19:37:48.946Z",
+        "kind": "addition"
       }
     }
   },
   "eckhartbeer": {
     "source": "https://eckhartbeer.com/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-11-25T19:57:44.842Z",
+    "checkedAt": "2026-11-26T19:38:05.667Z",
     "beers": {
       "helles lager": {
         "firstSeen": "2026-10-15T22:36:40.044Z",
@@ -631,7 +639,7 @@
   "threes-gowanus": {
     "source": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-25T20:02:28.406Z",
+    "checkedAt": "2026-11-26T19:42:32.731Z",
     "beers": {
       "threes + cellarmaker grey area": {
         "firstSeen": "2026-10-15T23:16:51.643Z",
@@ -750,7 +758,7 @@
   "flagship": {
     "source": "https://flagshipbrewery.nyc/taproom-draft-list/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-25T20:02:08.280Z",
+    "checkedAt": "2026-11-26T19:42:12.727Z",
     "beers": {
       "flagship + porterhouse wolf hound nitro": {
         "firstSeen": "2026-10-15T23:14:05.463Z",
@@ -876,7 +884,7 @@
   "evil-twin": {
     "source": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-25T19:59:13.807Z",
+    "checkedAt": "2026-11-26T19:39:25.776Z",
     "beers": {
       "tgi oktober ’26": {
         "firstSeen": "2026-10-15T23:14:36.944Z",
@@ -1033,13 +1041,21 @@
       "make it fruity vermillion dragon whisper": {
         "firstSeen": "2026-11-22T17:52:13.260Z",
         "kind": "addition"
+      },
+      "christmas lite": {
+        "firstSeen": "2026-11-26T19:39:25.776Z",
+        "kind": "addition"
+      },
+      "black cat marlon": {
+        "firstSeen": "2026-11-26T19:39:25.776Z",
+        "kind": "addition"
       }
     }
   },
   "grimm": {
     "source": "https://grimmales.com/location/taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-25T19:59:17.727Z",
+    "checkedAt": "2026-11-26T19:39:29.701Z",
     "beers": {
       "grimm weisse": {
         "firstSeen": "2026-10-15T23:14:42.903Z",
@@ -1158,7 +1174,7 @@
   "kills-boro": {
     "source": "https://killsboro.com/online-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-25T20:02:16.144Z",
+    "checkedAt": "2026-11-26T19:42:20.546Z",
     "beers": {
       "protect ya' czech": {
         "firstSeen": "2026-10-15T23:14:45.429Z",
@@ -1233,7 +1249,7 @@
   "gunhillbrewing": {
     "source": "https://www.gunhillpublickhouse.com/drinks-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-25T20:02:24.107Z",
+    "checkedAt": "2026-11-26T19:42:28.106Z",
     "beers": {
       "gun hill ipa": {
         "firstSeen": "2026-10-15T23:16:06.761Z",
@@ -1316,7 +1332,7 @@
   "evil-twin-dumbo": {
     "source": "https://eviltwin.nyc/location/dumbo-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-11-25T20:01:35.245Z",
+    "checkedAt": "2026-11-26T19:41:40.488Z",
     "beers": {
       "greenhouse west coast pils conditioned on american oak foudre": {
         "firstSeen": "2026-10-15T23:14:40.647Z",
