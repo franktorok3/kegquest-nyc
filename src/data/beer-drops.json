@@ -2,7 +2,7 @@
   "other-half-centre": {
     "source": "https://otherhalfbrewing.com/location/centre-street/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-02T07:59:40.591Z",
+    "checkedAt": "2026-12-03T12:38:13.029Z",
     "beers": {
       "double citra daydream": {
         "firstSeen": "2026-10-15T22:36:31.264Z",
@@ -321,7 +321,7 @@
   "other-half-rockefeller": {
     "source": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-02T07:59:43.586Z",
+    "checkedAt": "2026-12-03T12:38:15.864Z",
     "beers": {
       "snaps": {
         "firstSeen": "2026-10-15T22:36:33.470Z",
@@ -648,7 +648,7 @@
   "eckhartbeer": {
     "source": "https://eckhartbeer.com/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-02T08:00:03.833Z",
+    "checkedAt": "2026-12-03T12:38:29.972Z",
     "beers": {
       "helles lager": {
         "firstSeen": "2026-10-15T22:36:40.044Z",
@@ -695,7 +695,7 @@
   "threes-gowanus": {
     "source": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-02T08:04:55.714Z",
+    "checkedAt": "2026-12-03T12:43:15.497Z",
     "beers": {
       "threes + cellarmaker grey area": {
         "firstSeen": "2026-10-15T23:16:51.643Z",
@@ -814,7 +814,7 @@
   "flagship": {
     "source": "https://flagshipbrewery.nyc/taproom-draft-list/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-02T08:04:34.939Z",
+    "checkedAt": "2026-12-03T12:42:54.485Z",
     "beers": {
       "flagship + porterhouse wolf hound nitro": {
         "firstSeen": "2026-10-15T23:14:05.463Z",
@@ -940,7 +940,7 @@
   "evil-twin": {
     "source": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-02T08:01:39.866Z",
+    "checkedAt": "2026-12-03T12:40:01.805Z",
     "beers": {
       "tgi oktober ’26": {
         "firstSeen": "2026-10-15T23:14:36.944Z",
@@ -1111,7 +1111,7 @@
   "grimm": {
     "source": "https://grimmales.com/location/taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-02T08:01:43.909Z",
+    "checkedAt": "2026-12-03T12:40:05.871Z",
     "beers": {
       "grimm weisse": {
         "firstSeen": "2026-10-15T23:14:42.903Z",
@@ -1246,7 +1246,7 @@
   "kills-boro": {
     "source": "https://killsboro.com/online-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-02T08:04:43.363Z",
+    "checkedAt": "2026-12-03T12:43:02.709Z",
     "beers": {
       "protect ya' czech": {
         "firstSeen": "2026-10-15T23:14:45.429Z",
@@ -1315,13 +1315,25 @@
       "trash talk": {
         "firstSeen": "2026-11-17T19:17:37.789Z",
         "kind": "addition"
+      },
+      "chelita": {
+        "firstSeen": "2026-12-03T12:43:02.709Z",
+        "kind": "addition"
+      },
+      "pixelate": {
+        "firstSeen": "2026-12-03T12:43:02.709Z",
+        "kind": "addition"
+      },
+      "crown of care: chocolate, marshmallow, graham cracker": {
+        "firstSeen": "2026-12-03T12:43:02.709Z",
+        "kind": "addition"
       }
     }
   },
   "gunhillbrewing": {
     "source": "https://www.gunhillpublickhouse.com/drinks-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-02T08:04:51.290Z",
+    "checkedAt": "2026-12-03T12:43:10.968Z",
     "beers": {
       "gun hill ipa": {
         "firstSeen": "2026-10-15T23:16:06.761Z",
@@ -1404,7 +1416,7 @@
   "evil-twin-dumbo": {
     "source": "https://eviltwin.nyc/location/dumbo-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-02T08:04:01.816Z",
+    "checkedAt": "2026-12-03T12:42:21.306Z",
     "beers": {
       "greenhouse west coast pils conditioned on american oak foudre": {
         "firstSeen": "2026-10-15T23:14:40.647Z",
