@@ -2,7 +2,7 @@
   "other-half-centre": {
     "source": "https://otherhalfbrewing.com/location/centre-street/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-04T19:04:29.723Z",
+    "checkedAt": "2026-12-05T18:47:44.052Z",
     "beers": {
       "double citra daydream": {
         "firstSeen": "2026-10-15T22:36:31.264Z",
@@ -315,13 +315,41 @@
       "yesterdayz": {
         "firstSeen": "2026-11-29T18:42:39.228Z",
         "kind": "addition"
+      },
+      "nucleate (2026)": {
+        "firstSeen": "2026-12-05T18:47:44.052Z",
+        "kind": "addition"
+      },
+      "banana camp": {
+        "firstSeen": "2026-12-05T18:47:44.052Z",
+        "kind": "addition"
+      },
+      "kill the lights 2026 (white wax)": {
+        "firstSeen": "2026-12-05T18:47:44.052Z",
+        "kind": "addition"
+      },
+      "wake & brew": {
+        "firstSeen": "2026-12-05T18:47:44.052Z",
+        "kind": "addition"
+      },
+      "triple barrel benthic (2025)": {
+        "firstSeen": "2026-12-05T18:47:44.052Z",
+        "kind": "addition"
+      },
+      "marabi benthic (2025)": {
+        "firstSeen": "2026-12-05T18:47:44.052Z",
+        "kind": "addition"
+      },
+      "celebration city": {
+        "firstSeen": "2026-12-05T18:47:44.052Z",
+        "kind": "addition"
       }
     }
   },
   "other-half-rockefeller": {
     "source": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-04T19:04:32.272Z",
+    "checkedAt": "2026-12-05T18:47:46.376Z",
     "beers": {
       "snaps": {
         "firstSeen": "2026-10-15T22:36:33.470Z",
@@ -650,13 +678,25 @@
       "out of order: raspberry sorbet": {
         "firstSeen": "2026-12-04T19:04:32.272Z",
         "kind": "addition"
+      },
+      "hops on the hudson": {
+        "firstSeen": "2026-12-05T18:47:46.376Z",
+        "kind": "addition"
+      },
+      "hdhc pulp (freaky friday)": {
+        "firstSeen": "2026-12-05T18:47:46.376Z",
+        "kind": "addition"
+      },
+      "ba snowbirds 10": {
+        "firstSeen": "2026-12-05T18:47:46.376Z",
+        "kind": "addition"
       }
     }
   },
   "eckhartbeer": {
     "source": "https://eckhartbeer.com/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-04T19:04:48.012Z",
+    "checkedAt": "2026-12-05T18:48:02.912Z",
     "beers": {
       "helles lager": {
         "firstSeen": "2026-10-15T22:36:40.044Z",
@@ -703,7 +743,7 @@
   "threes-gowanus": {
     "source": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-04T19:09:39.788Z",
+    "checkedAt": "2026-12-05T18:53:08.187Z",
     "beers": {
       "threes + cellarmaker grey area": {
         "firstSeen": "2026-10-15T23:16:51.643Z",
@@ -948,7 +988,7 @@
   "evil-twin": {
     "source": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-04T19:06:28.017Z",
+    "checkedAt": "2026-12-05T18:49:55.876Z",
     "beers": {
       "tgi oktober ’26": {
         "firstSeen": "2026-10-15T23:14:36.944Z",
@@ -1139,7 +1179,7 @@
   "grimm": {
     "source": "https://grimmales.com/location/taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-04T19:06:32.119Z",
+    "checkedAt": "2026-12-05T18:50:00.023Z",
     "beers": {
       "grimm weisse": {
         "firstSeen": "2026-10-15T23:14:42.903Z",
@@ -1274,7 +1314,7 @@
   "kills-boro": {
     "source": "https://killsboro.com/online-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-04T19:09:27.351Z",
+    "checkedAt": "2026-12-05T18:52:55.677Z",
     "beers": {
       "protect ya' czech": {
         "firstSeen": "2026-10-15T23:14:45.429Z",
@@ -1361,7 +1401,7 @@
   "gunhillbrewing": {
     "source": "https://www.gunhillpublickhouse.com/drinks-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-04T19:09:35.322Z",
+    "checkedAt": "2026-12-05T18:53:03.572Z",
     "beers": {
       "gun hill ipa": {
         "firstSeen": "2026-10-15T23:16:06.761Z",
@@ -1444,7 +1484,7 @@
   "evil-twin-dumbo": {
     "source": "https://eviltwin.nyc/location/dumbo-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-04T19:08:46.146Z",
+    "checkedAt": "2026-12-05T18:52:15.103Z",
     "beers": {
       "greenhouse west coast pils conditioned on american oak foudre": {
         "firstSeen": "2026-10-15T23:14:40.647Z",
