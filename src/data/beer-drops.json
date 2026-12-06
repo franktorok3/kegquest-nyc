@@ -2,7 +2,7 @@
   "other-half-centre": {
     "source": "https://otherhalfbrewing.com/location/centre-street/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-05T18:47:44.052Z",
+    "checkedAt": "2026-12-06T18:44:36.177Z",
     "beers": {
       "double citra daydream": {
         "firstSeen": "2026-10-15T22:36:31.264Z",
@@ -349,7 +349,7 @@
   "other-half-rockefeller": {
     "source": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-05T18:47:46.376Z",
+    "checkedAt": "2026-12-06T18:44:39.015Z",
     "beers": {
       "snaps": {
         "firstSeen": "2026-10-15T22:36:33.470Z",
@@ -690,13 +690,25 @@
       "ba snowbirds 10": {
         "firstSeen": "2026-12-05T18:47:46.376Z",
         "kind": "addition"
+      },
+      "reciprocal": {
+        "firstSeen": "2026-12-06T18:44:39.015Z",
+        "kind": "addition"
+      },
+      "celebration city": {
+        "firstSeen": "2026-12-06T18:44:39.015Z",
+        "kind": "addition"
+      },
+      "blue crab special reserve": {
+        "firstSeen": "2026-12-06T18:44:39.015Z",
+        "kind": "addition"
       }
     }
   },
   "eckhartbeer": {
     "source": "https://eckhartbeer.com/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-05T18:48:02.912Z",
+    "checkedAt": "2026-12-06T18:44:56.245Z",
     "beers": {
       "helles lager": {
         "firstSeen": "2026-10-15T22:36:40.044Z",
@@ -743,7 +755,7 @@
   "threes-gowanus": {
     "source": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-05T18:53:08.187Z",
+    "checkedAt": "2026-12-06T18:49:48.343Z",
     "beers": {
       "threes + cellarmaker grey area": {
         "firstSeen": "2026-10-15T23:16:51.643Z",
@@ -862,7 +874,7 @@
   "flagship": {
     "source": "https://flagshipbrewery.nyc/taproom-draft-list/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-04T19:09:19.178Z",
+    "checkedAt": "2026-12-06T18:49:27.425Z",
     "beers": {
       "flagship + porterhouse wolf hound nitro": {
         "firstSeen": "2026-10-15T23:14:05.463Z",
@@ -988,7 +1000,7 @@
   "evil-twin": {
     "source": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-05T18:49:55.876Z",
+    "checkedAt": "2026-12-06T18:46:29.852Z",
     "beers": {
       "tgi oktober ’26": {
         "firstSeen": "2026-10-15T23:14:36.944Z",
@@ -1173,13 +1185,17 @@
       "christmas eve at a new york city hotel room royal suite edition": {
         "firstSeen": "2026-12-04T19:06:28.017Z",
         "kind": "addition"
+      },
+      "ornithology beer": {
+        "firstSeen": "2026-12-06T18:46:29.852Z",
+        "kind": "addition"
       }
     }
   },
   "grimm": {
     "source": "https://grimmales.com/location/taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-05T18:50:00.023Z",
+    "checkedAt": "2026-12-06T18:46:33.803Z",
     "beers": {
       "grimm weisse": {
         "firstSeen": "2026-10-15T23:14:42.903Z",
@@ -1314,7 +1330,7 @@
   "kills-boro": {
     "source": "https://killsboro.com/online-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-05T18:52:55.677Z",
+    "checkedAt": "2026-12-06T18:49:35.524Z",
     "beers": {
       "protect ya' czech": {
         "firstSeen": "2026-10-15T23:14:45.429Z",
@@ -1401,7 +1417,7 @@
   "gunhillbrewing": {
     "source": "https://www.gunhillpublickhouse.com/drinks-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-05T18:53:03.572Z",
+    "checkedAt": "2026-12-06T18:49:43.684Z",
     "beers": {
       "gun hill ipa": {
         "firstSeen": "2026-10-15T23:16:06.761Z",
@@ -1484,7 +1500,7 @@
   "evil-twin-dumbo": {
     "source": "https://eviltwin.nyc/location/dumbo-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-05T18:52:15.103Z",
+    "checkedAt": "2026-12-06T18:48:53.051Z",
     "beers": {
       "greenhouse west coast pils conditioned on american oak foudre": {
         "firstSeen": "2026-10-15T23:14:40.647Z",
@@ -1652,6 +1668,10 @@
       },
       "barrel-aged even more candy canes": {
         "firstSeen": "2026-12-04T19:08:46.146Z",
+        "kind": "addition"
+      },
+      "make it fruity lychee, mango, white tea": {
+        "firstSeen": "2026-12-06T18:48:53.051Z",
         "kind": "addition"
       }
     }
