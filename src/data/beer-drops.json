@@ -2,7 +2,7 @@
   "other-half-centre": {
     "source": "https://otherhalfbrewing.com/location/centre-street/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-14T01:55:32.003Z",
+    "checkedAt": "2026-12-15T07:41:09.754Z",
     "beers": {
       "double citra daydream": {
         "firstSeen": "2026-10-15T22:36:31.264Z",
@@ -395,13 +395,29 @@
       "luppolo": {
         "firstSeen": "2026-12-13T02:00:49.808Z",
         "kind": "addition"
+      },
+      "one eye, nine lives": {
+        "firstSeen": "2026-12-15T07:41:09.754Z",
+        "kind": "addition"
+      },
+      "blue crab special reserve": {
+        "firstSeen": "2026-12-15T07:41:09.754Z",
+        "kind": "addition"
+      },
+      "cheddar broccoli": {
+        "firstSeen": "2026-12-15T07:41:09.754Z",
+        "kind": "addition"
+      },
+      "emerald glow": {
+        "firstSeen": "2026-12-15T07:41:09.754Z",
+        "kind": "addition"
       }
     }
   },
   "other-half-rockefeller": {
     "source": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-14T01:55:35.521Z",
+    "checkedAt": "2026-12-15T07:41:11.429Z",
     "beers": {
       "snaps": {
         "firstSeen": "2026-10-15T22:36:33.470Z",
@@ -802,13 +818,17 @@
       "kersteperiode": {
         "firstSeen": "2026-12-13T02:00:52.034Z",
         "kind": "addition"
+      },
+      "alexandr": {
+        "firstSeen": "2026-12-15T07:41:11.429Z",
+        "kind": "addition"
       }
     }
   },
   "eckhartbeer": {
     "source": "https://eckhartbeer.com/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-14T01:56:02.938Z",
+    "checkedAt": "2026-12-15T07:41:32.903Z",
     "beers": {
       "helles lager": {
         "firstSeen": "2026-10-15T22:36:40.044Z",
@@ -875,7 +895,7 @@
   "threes-gowanus": {
     "source": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-14T02:00:55.230Z",
+    "checkedAt": "2026-12-15T07:46:10.076Z",
     "beers": {
       "threes + cellarmaker grey area": {
         "firstSeen": "2026-10-15T23:16:51.643Z",
@@ -998,7 +1018,7 @@
   "flagship": {
     "source": "https://flagshipbrewery.nyc/taproom-draft-list/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-14T02:00:34.963Z",
+    "checkedAt": "2026-12-15T07:45:49.789Z",
     "beers": {
       "flagship + porterhouse wolf hound nitro": {
         "firstSeen": "2026-10-15T23:14:05.463Z",
@@ -1128,7 +1148,7 @@
   "evil-twin": {
     "source": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-14T01:57:31.702Z",
+    "checkedAt": "2026-12-15T07:42:58.604Z",
     "beers": {
       "tgi oktober ’26": {
         "firstSeen": "2026-10-15T23:14:36.944Z",
@@ -1343,7 +1363,7 @@
   "grimm": {
     "source": "https://grimmales.com/location/taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-14T01:57:35.855Z",
+    "checkedAt": "2026-12-15T07:43:02.478Z",
     "beers": {
       "grimm weisse": {
         "firstSeen": "2026-10-15T23:14:42.903Z",
@@ -1482,7 +1502,7 @@
   "kills-boro": {
     "source": "https://killsboro.com/online-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-14T02:00:42.977Z",
+    "checkedAt": "2026-12-15T07:45:57.752Z",
     "beers": {
       "protect ya' czech": {
         "firstSeen": "2026-10-15T23:14:45.429Z",
@@ -1569,7 +1589,7 @@
   "gunhillbrewing": {
     "source": "https://www.gunhillpublickhouse.com/drinks-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-14T02:00:50.874Z",
+    "checkedAt": "2026-12-15T07:46:05.615Z",
     "beers": {
       "gun hill ipa": {
         "firstSeen": "2026-10-15T23:16:06.761Z",
@@ -1652,7 +1672,7 @@
   "evil-twin-dumbo": {
     "source": "https://eviltwin.nyc/location/dumbo-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-14T02:00:00.909Z",
+    "checkedAt": "2026-12-15T07:45:17.118Z",
     "beers": {
       "greenhouse west coast pils conditioned on american oak foudre": {
         "firstSeen": "2026-10-15T23:14:40.647Z",
@@ -1828,6 +1848,14 @@
       },
       "carporter": {
         "firstSeen": "2026-12-13T02:05:10.823Z",
+        "kind": "addition"
+      },
+      "a.j. - artificial juicetelligence": {
+        "firstSeen": "2026-12-15T07:45:17.118Z",
+        "kind": "addition"
+      },
+      "crème de la crème de la crème": {
+        "firstSeen": "2026-12-15T07:45:17.118Z",
         "kind": "addition"
       }
     }
