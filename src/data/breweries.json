@@ -8,41 +8,21 @@
     "addressEvidence": "195 Centre Street",
     "displayAddress": "195 Centre Street, Brooklyn, NY 11231",
     "hoursEvidence": "Monday 12pm – 10pm Tuesday 12pm – 10pm Wednesday 12pm – 10pm Thursday 12pm – 10pm Friday 12pm – 12am Saturday 10am – 12am Sunday 11am – 9pm",
-    "checkedAt": "2026-12-15T07:41:09.754Z",
-    "verifiedAt": "2026-12-15T07:41:09.754Z",
-    "menuVerifiedAt": "2026-12-15T07:41:09.754Z",
+    "checkedAt": "2026-12-16T04:45:59.283Z",
+    "verifiedAt": "2026-12-16T04:45:59.283Z",
+    "menuVerifiedAt": "2026-12-16T04:45:59.283Z",
     "status": "verified",
     "image": "https://cooler-images.arryved.com/other-half-brewing/Other-Half-Brewing-Brooklyn-NY.jpg?width=2048&height=1366",
     "beers": [
       {
-        "name": "One Eye, Nine Lives",
+        "name": "Yesterdayz",
         "style": "IPA - New England / Hazy",
-        "abv": 6.8
+        "abv": 7
       },
       {
-        "name": "Blue Crab Special Reserve",
-        "style": "IPA - Imperial / Double New England / Hazy",
-        "abv": 8.5
-      },
-      {
-        "name": "Cheddar Broccoli",
-        "style": "IPA - Imperial / Double New England / Hazy",
-        "abv": 7.9
-      },
-      {
-        "name": "Emerald Glow",
-        "style": "IPA - Imperial / Double New England / Hazy",
-        "abv": 8
-      },
-      {
-        "name": "Comfort Hops",
-        "style": "IPA - Imperial / Double New England / Hazy",
-        "abv": 8.5
-      },
-      {
-        "name": "Chit Code",
-        "style": "IPA - Imperial / Double New England / Hazy",
-        "abv": 8
+        "name": "Forever Ever",
+        "style": "IPA - Session New England / Hazy",
+        "abv": 4.7
       },
       {
         "name": "Out of Order: Raspberry Sorbet",
@@ -65,6 +45,16 @@
         "abv": 6.8
       },
       {
+        "name": "One Eye, Nine Lives",
+        "style": "IPA - New England / Hazy",
+        "abv": 6.8
+      },
+      {
+        "name": "Cheddar Broccoli",
+        "style": "IPA - Imperial / Double New England / Hazy",
+        "abv": 7.9
+      },
+      {
         "name": "Cabin Fever",
         "style": "IPA - Imperial / Double New England / Hazy",
         "abv": 8
@@ -75,9 +65,29 @@
         "abv": 8
       },
       {
+        "name": "Emerald Glow",
+        "style": "IPA - Imperial / Double New England / Hazy",
+        "abv": 8
+      },
+      {
+        "name": "Chit Code",
+        "style": "IPA - Imperial / Double New England / Hazy",
+        "abv": 8
+      },
+      {
         "name": "Weather Sweater",
         "style": "IPA - Imperial / Double",
         "abv": 8.2
+      },
+      {
+        "name": "Blue Crab Special Reserve",
+        "style": "IPA - Imperial / Double New England / Hazy",
+        "abv": 8.5
+      },
+      {
+        "name": "Comfort Hops",
+        "style": "IPA - Imperial / Double New England / Hazy",
+        "abv": 8.5
       },
       {
         "name": "Kersteperiode",
@@ -105,7 +115,7 @@
     "address": "195 Centre Street, Brooklyn, NY 11231",
     "note": "Extracted from an explicitly labeled draft section.",
     "parserVersion": "tapbound-2",
-    "contentChecksum": "e3bd2006e3f453a373a79e8aae3a3a4f498ddc43e9503207fd7a5a47d6b4f29d",
+    "contentChecksum": "a7c8e28442385e4d1addca181297920d5b832b9f5f27dc3e052e6013828f6444",
     "menuSource": "https://otherhalfbrewing.com/location/centre-street/",
     "description": null
   },
@@ -118,9 +128,9 @@
     "addressEvidence": "333 Douglass Street",
     "displayAddress": "333 Douglass Street, Brooklyn, NY 11217",
     "hoursEvidence": "MONDAY\n\n12 - Midnight\n(Kitchen 5-10pm)\n\nTUESDAY\n\n12 - Midnight\n(Kitchen 5-10pm)\n\nWEDNESDAY\n\n12 - Midnight\n(Kitchen 5-10pm)\n\nTHURSDAY\n\n12 - Midnight\n(Kitchen 5-11pm)\n\nFRIDAY\n\n12 - Midnight\n(Kitchen 4-10pm)\n\nSATURDAY\n\n12 - Midnight\n(Kitchen 12-11pm)\n\nSUNDAY\n\n12 - 11pm\n(Kitchen 12-10pm)",
-    "checkedAt": "2026-12-15T07:42:35.071Z",
-    "verifiedAt": "2026-12-15T07:42:35.071Z",
-    "menuVerifiedAt": "2026-12-15T07:46:10.076Z",
+    "checkedAt": "2026-12-16T04:47:33.196Z",
+    "verifiedAt": "2026-12-16T04:47:33.196Z",
+    "menuVerifiedAt": "2026-12-16T04:51:14.456Z",
     "status": "verified",
     "image": null,
     "beers": [
@@ -241,7 +251,7 @@
     "contentChecksum": "c26daef13e67493dbdd2215ecdb5820ac2d06bdba7880e3772cb056c88669593",
     "menuSource": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "description": "Gowanus brewery, coffee shop, beer shop, beer garden, and music venue. The linked BeerMenus draft list includes guest breweries.",
-    "browserVerifiedAt": "2026-12-15T07:42:35.071Z",
+    "browserVerifiedAt": "2026-12-16T04:47:33.196Z",
     "detailEvidence": "https://threesbrewing.com/pages/gowanus"
   },
   {
@@ -253,8 +263,8 @@
     "addressEvidence": "7801 77th ave",
     "displayAddress": "78-01 77th Avenue, Glendale, NY",
     "hoursEvidence": "mon: closed tue-thu: 5pm-10pm fri: 5pm-11pm sat: 12pm-11pm sun: 12pm-8pm",
-    "checkedAt": "2026-12-15T07:42:39.499Z",
-    "verifiedAt": "2026-12-15T07:42:39.499Z",
+    "checkedAt": "2026-12-16T04:47:37.719Z",
+    "verifiedAt": "2026-12-16T04:47:37.719Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://freight.cargo.site/w/1200/i/F1856499129424979032945058861447/Taproom_BK_02.jpg",
@@ -267,7 +277,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://finbackbrewery.com/spaces",
     "description": "Finback’s original production brewery and barrel-program taproom. Weekend food pop-ups vary. Published beer menus are dated 7/9 without a confirmed year; current draft availability is unverified.",
-    "browserVerifiedAt": "2026-12-15T07:42:39.499Z",
+    "browserVerifiedAt": "2026-12-16T04:47:37.719Z",
     "detailEvidence": "https://finbackbrewery.com/spaces"
   },
   {
@@ -279,9 +289,9 @@
     "addressEvidence": "40 Minthorne St",
     "displayAddress": "40 Minthorne Street, Staten Island, NY 10301",
     "hoursEvidence": "Monday: Closed Tuesday: Closed Wednesday: 5PM - 11PM Thursday: 12PM – 12AM Friday: 12PM – 12AM Saturday: 12PM – 12AM Sunday: 12PM – 8 PM",
-    "checkedAt": "2026-12-15T07:42:43.130Z",
-    "verifiedAt": "2026-12-15T07:42:43.130Z",
-    "menuVerifiedAt": "2026-12-15T07:45:49.789Z",
+    "checkedAt": "2026-12-16T04:47:41.974Z",
+    "verifiedAt": "2026-12-16T04:47:41.974Z",
+    "menuVerifiedAt": "2026-12-16T04:50:53.722Z",
     "status": "verified",
     "image": null,
     "beers": [
@@ -360,7 +370,7 @@
     "contentChecksum": "dd02396b302a28f11089c32add41396803c38429b773fc0d828c877551086db5",
     "menuSource": "https://flagshipbrewery.nyc/taproom-draft-list/",
     "description": "A spacious Tompkinsville taproom with outdoor seating and a dog-friendly policy.",
-    "browserVerifiedAt": "2026-12-15T07:42:43.130Z",
+    "browserVerifiedAt": "2026-12-16T04:47:41.974Z",
     "detailEvidence": "https://flagshipbrewery.nyc/tap-room-2/"
   },
   {
@@ -372,8 +382,8 @@
     "addressEvidence": "856 East",
     "displayAddress": "856 East 136th Street, Bronx, NY",
     "hoursEvidence": "At this time, The Bronx Brewery Backyard will not be open for daily service.",
-    "checkedAt": "2026-12-15T07:41:11.126Z",
-    "verifiedAt": "2026-12-15T07:41:11.126Z",
+    "checkedAt": "2026-12-16T04:46:01.606Z",
+    "verifiedAt": "2026-12-16T04:46:01.606Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -396,9 +406,9 @@
     "addressEvidence": "600 5th Avenue",
     "displayAddress": "600 5th Avenue, New York, NY 10020",
     "hoursEvidence": "Monday 12pm – 8pm Tuesday 12pm – 10pm Wednesday 12pm – 10pm Thursday 12pm – 10pm Friday 12pm – 10pm Saturday 12pm – 10pm Sunday 12pm – 8pm",
-    "checkedAt": "2026-12-15T07:41:11.429Z",
-    "verifiedAt": "2026-12-15T07:41:11.429Z",
-    "menuVerifiedAt": "2026-12-15T07:41:11.429Z",
+    "checkedAt": "2026-12-16T04:46:01.987Z",
+    "verifiedAt": "2026-12-16T04:46:01.987Z",
+    "menuVerifiedAt": "2026-12-16T04:46:01.987Z",
     "status": "verified",
     "image": "https://cooler-images.arryved.com/other-half-brewing/rockcenter_hero.jpg?width=2400&height=1600",
     "beers": [
@@ -408,9 +418,9 @@
         "abv": 5
       },
       {
-        "name": "Celebration City",
-        "style": "IPA - Red",
-        "abv": 6.8
+        "name": "Forever Ever",
+        "style": "IPA - Session New England / Hazy",
+        "abv": 4.7
       },
       {
         "name": "Green City",
@@ -433,6 +443,11 @@
         "abv": 6.8
       },
       {
+        "name": "Luppolo",
+        "style": "Pilsner - Italian",
+        "abv": 5
+      },
+      {
         "name": "Croissant",
         "style": "IPA - New England / Hazy",
         "abv": 6.5
@@ -441,6 +456,11 @@
         "name": "Blue Crab",
         "style": "IPA - New England / Hazy",
         "abv": 6.5
+      },
+      {
+        "name": "Celebration City",
+        "style": "IPA - Red",
+        "abv": 6.8
       },
       {
         "name": "One Eye, Nine Lives",
@@ -483,9 +503,9 @@
         "abv": 5
       },
       {
-        "name": "Short, Dark & Handsome (with Peanut Butter and Milk Chocolate)",
-        "style": "Stout - Milk / Sweet",
-        "abv": 7.2
+        "name": "BA Space Brunch Maple Coffee Hazelnut Ice Cream Bar",
+        "style": "Stout - Imperial / Double Pastry",
+        "abv": 11.2
       },
       {
         "name": "Escapists: Hurricane",
@@ -498,7 +518,7 @@
     "address": "600 5th Avenue, New York, NY 10020",
     "note": "Extracted from an explicitly labeled draft section.",
     "parserVersion": "tapbound-2",
-    "contentChecksum": "8fc4a0f84fd71c939bd5a0f5931308c0124698faf678e8b0374ada93ffcf5253",
+    "contentChecksum": "9d7b57c71e77d9c1010b86b19802e37d6154723ffd86813cf020e313f298fa65",
     "menuSource": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "description": null
   },
@@ -511,8 +531,8 @@
     "addressEvidence": "10-28 46th Ave",
     "displayAddress": "10-28 46th Avenue, Long Island City, NY 11101",
     "hoursEvidence": "Monday: 2pm -10pm Tuesday: 2pm -11pm Wednesday 2pm -11pm Thursday: 2pm - 12am Friday: 12pm - 1am Saturday: 12pm - 1am Sunday: 12pm - 10pm",
-    "checkedAt": "2026-12-15T07:42:54.687Z",
-    "verifiedAt": "2026-12-15T07:42:54.687Z",
+    "checkedAt": "2026-12-16T04:47:54.272Z",
+    "verifiedAt": "2026-12-16T04:47:54.272Z",
     "menuVerifiedAt": "2026-11-10T17:55:26.337Z",
     "status": "verified",
     "image": null,
@@ -610,7 +630,7 @@
     "contentChecksum": "850869a62a2a56e84e45aa957f3f87706013d20fc94014b802c90072a943fb8e",
     "menuSource": "https://www.fifthhammerbrewing.com/beer-menu",
     "description": null,
-    "browserVerifiedAt": "2026-12-15T07:42:54.687Z",
+    "browserVerifiedAt": "2026-12-16T04:47:54.272Z",
     "detailEvidence": "https://www.fifthhammerbrewing.com/"
   },
   {
@@ -622,9 +642,9 @@
     "addressEvidence": "1616 George St",
     "displayAddress": "1616 George Street, Ridgewood, NY 11385",
     "hoursEvidence": "Monday 4pm – 9pm Tuesday 4pm – 9pm Wednesday 4pm – 9pm Thursday 4pm – 9pm Friday 12pm – 12am Saturday 12pm – 12am Sunday 12pm – 10pm",
-    "checkedAt": "2026-12-15T07:42:58.604Z",
-    "verifiedAt": "2026-12-15T07:42:58.604Z",
-    "menuVerifiedAt": "2026-12-15T07:42:58.604Z",
+    "checkedAt": "2026-12-16T04:47:58.354Z",
+    "verifiedAt": "2026-12-16T04:47:58.354Z",
+    "menuVerifiedAt": "2026-12-16T04:47:58.354Z",
     "status": "verified",
     "image": "https://cooler-images.arryved.com/evil-twin-brewing-nyc/676958F2-D69E-4FA3-990A-45EF28FD3D9F-scaled.jpeg?width=2560&height=2560",
     "beers": [
@@ -730,14 +750,14 @@
       }
     ],
     "tapStatus": "verified",
-    "hours": "Monday 4pm – 9pm Tuesday 4pm – 9pm Wednesday 4pm – 9pm Thursday 4pm – 9pm Friday 12pm – 12am Saturday 12pm – 12am Sunday 12pm – 10pm",
+    "hours": null,
     "address": "1616 George Street, Ridgewood, NY 11385",
     "note": "Verified from the rendered, location-specific draft menu with Playwright. Packaged drinks are excluded.",
     "parserVersion": "tapbound-browser-3",
     "contentChecksum": "0f728e29dac983eacf7436b7436b0f66c79c09878904fdd34b86bb6c96832af7",
     "menuSource": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "description": null,
-    "browserVerifiedAt": "2026-12-15T07:42:58.604Z",
+    "browserVerifiedAt": "2026-12-16T04:47:58.354Z",
     "detailEvidence": "https://eviltwin.nyc/location/ridgewood-taproom/"
   },
   {
@@ -749,9 +769,9 @@
     "addressEvidence": "990 Metropolitan Ave",
     "displayAddress": "990 Metropolitan Avenue, Brooklyn, NY 11211",
     "hoursEvidence": "Monday 2pm – 10pm Tuesday 2pm – 10pm Wednesday 2pm – 10pm Thursday 2pm – 10pm Friday 12pm – 12am Saturday 12pm – 12am Sunday 12pm – 8pm",
-    "checkedAt": "2026-12-15T07:43:02.478Z",
-    "verifiedAt": "2026-12-15T07:43:02.478Z",
-    "menuVerifiedAt": "2026-12-15T07:43:02.478Z",
+    "checkedAt": "2026-12-16T04:48:02.728Z",
+    "verifiedAt": "2026-12-16T04:48:02.728Z",
+    "menuVerifiedAt": "2026-12-16T04:48:02.728Z",
     "status": "verified",
     "image": "https://cooler-images.arryved.com/grimm-artisanal-ales/Taproom-Downstairs-Space_Private-Event_Setelin-2024-14-1.jpg?width=2048&height=1463",
     "beers": [
@@ -852,14 +872,14 @@
       }
     ],
     "tapStatus": "verified",
-    "hours": "Monday 2pm – 10pm Tuesday 2pm – 10pm Wednesday 2pm – 10pm Thursday 2pm – 10pm Friday 12pm – 12am Saturday 12pm – 12am Sunday 12pm – 8pm",
+    "hours": null,
     "address": "990 Metropolitan Avenue, Brooklyn, NY 11211",
     "note": "Verified from the rendered, location-specific draft menu with Playwright. Packaged drinks are excluded.",
     "parserVersion": "tapbound-browser-3",
     "contentChecksum": "376e5b2864ef2e262de0ba0fc67a35b04c60f1debc1762e39191d6218270547f",
     "menuSource": "https://grimmales.com/location/taproom/",
     "description": "Production-brewery taproom with Grimm beers, Physica wines, Lala’s apizza, and a separate rooftop bar.",
-    "browserVerifiedAt": "2026-12-15T07:43:02.478Z",
+    "browserVerifiedAt": "2026-12-16T04:48:02.728Z",
     "detailEvidence": "https://grimmales.com/location/taproom/"
   },
   {
@@ -871,8 +891,8 @@
     "addressEvidence": "623 Sackett St.",
     "displayAddress": "623 Sackett Street, Brooklyn, NY 11217",
     "hoursEvidence": "Mon-Thurs: 2-10pm Friday: 2pm-midnight Saturday: 12-midnight Sunday: 12-9pm",
-    "checkedAt": "2026-12-15T07:43:06.601Z",
-    "verifiedAt": "2026-12-15T07:43:06.601Z",
+    "checkedAt": "2026-12-16T04:48:06.908Z",
+    "verifiedAt": "2026-12-16T04:48:06.908Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://images.squarespace-cdn.com/content/v1/5784fb8829687fbea45f08d1/eecd26e7-9dff-4a86-ad86-4c6c873a90f3/Wild+East+Taproom?format=1500w",
@@ -885,7 +905,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.wildeastbrewing.com/",
     "description": "European-inspired lagers, hop-forward beers, and mixed fermentation, with indoor and outdoor seating. Food pop-ups generally run Friday–Sunday.",
-    "browserVerifiedAt": "2026-12-15T07:43:06.601Z",
+    "browserVerifiedAt": "2026-12-16T04:48:06.908Z",
     "detailEvidence": "https://www.wildeastbrewing.com/"
   },
   {
@@ -897,9 +917,9 @@
     "addressEvidence": "814 Richmond Terrace",
     "displayAddress": "814 Richmond Terrace, Staten Island, NY 10301",
     "hoursEvidence": "Mon 12-10 p.m. Tue Closed Wed 12-10 p.m. Thu 12-10 p.m. Fri 12-11 p.m. Sat 12-11 p.m. Sun 12-10 p.m.",
-    "checkedAt": "2026-12-15T07:43:10.723Z",
-    "verifiedAt": "2026-12-15T07:43:10.723Z",
-    "menuVerifiedAt": "2026-12-15T07:45:57.752Z",
+    "checkedAt": "2026-12-16T04:48:11.307Z",
+    "verifiedAt": "2026-12-16T04:48:11.307Z",
+    "menuVerifiedAt": "2026-12-16T04:51:02.046Z",
     "status": "verified",
     "image": "https://killsboro.com/images/kills-boro-taproom-celebration-share.jpg",
     "beers": [
@@ -986,7 +1006,7 @@
     "contentChecksum": "77cbc15fc764bdf4e1a1d3b5467357095be2d340a90e14a4520814381de6bb25",
     "menuSource": "https://killsboro.com/online-menu",
     "description": "Brewery taproom and Knead restaurant under one roof, with Czech side-pull pours and a live draft menu.",
-    "browserVerifiedAt": "2026-12-15T07:43:10.723Z",
+    "browserVerifiedAt": "2026-12-16T04:48:11.307Z",
     "detailEvidence": "https://killsboro.com/"
   },
   {
@@ -995,8 +1015,8 @@
     "borough": "Manhattan",
     "neighborhood": "Harlem",
     "source": "https://www.harlembrewing.com/",
-    "checkedAt": "2026-12-15T07:41:13.732Z",
-    "verifiedAt": "2026-12-15T07:41:13.732Z",
+    "checkedAt": "2026-12-16T04:46:05.192Z",
+    "verifiedAt": "2026-12-16T04:46:05.192Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://d3ciwvs59ifrt8.cloudfront.net/a02e5a7a-d7d4-4460-b933-6a0c761e7ef1/f09c9e82-545a-461a-bbe9-3a7e2d32fdba.jpg",
@@ -1017,11 +1037,11 @@
     "neighborhood": "Manhattan",
     "source": "https://www.browngirlsbrew.com/",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:14.383Z",
-    "verifiedAt": "2026-12-15T07:41:14.383Z",
+    "checkedAt": "2026-12-16T04:46:05.776Z",
+    "verifiedAt": "2026-12-16T04:46:05.776Z",
     "menuVerifiedAt": null,
     "status": "verified",
-    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfHlcDoQQKv7OADFBNZJy4B2Jc2Mmmu--UsW-EzyKGGabS32YyRqXVJNgM2F-d9UvExXKppyahMoQqu-AmCuBVNsTqABMXgD1WSvFitRP0NxCXALX6ZOYNW-JNOeHpkMnY8jrcmmQ5gGw4l_W0l9ow--_aapMZ2eRT0SAyYvh-hnlF5-nJbjL-HGS66PTw=w16383",
+    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdtVFPMKJS8XKCIxoG7Ti2Py_KDuy1qAmpWOZil2DQ2DUdBJY42__kdEsl5rhuKNXlacQsJcacj46BLfVpzdjEcTsPCmNl3gMr-QkOtnPCROd00nWPdJEeN00MBwjSOVFWypUyfKttwS00Bu7X56WfMgQ18uLQcuv4ANpqg1W4uHJO2rRmbqW11Hirlksc=w16383",
     "beers": [],
     "tapStatus": "unavailable",
     "hours": null,
@@ -1042,8 +1062,8 @@
     "addressEvidence": "424-426 W 54th St",
     "displayAddress": "424-426 West 54th Street, New York, NY 10019",
     "hoursEvidence": "Monday Closed Tuesday Closed Wednesday Closed Thursday 4:00pm - 10:00pm Friday 4:00pm - 10:00pm Saturday 2:00pm - 8:00pm Sunday 2:00pm - 8:00pm",
-    "checkedAt": "2026-12-15T07:43:22.508Z",
-    "verifiedAt": "2026-12-15T07:43:22.508Z",
+    "checkedAt": "2026-12-16T04:48:23.127Z",
+    "verifiedAt": "2026-12-16T04:48:23.127Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1056,7 +1076,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.simplebrewingcompany.org/",
     "description": "A community-focused taproom inside Prime Produce with writing groups, open mic nights, and locally brewed beers.",
-    "browserVerifiedAt": "2026-12-15T07:43:22.508Z",
+    "browserVerifiedAt": "2026-12-16T04:48:23.127Z",
     "detailEvidence": "https://www.simplebrewingcompany.org/"
   },
   {
@@ -1066,7 +1086,7 @@
     "neighborhood": "Manhattan",
     "source": "https://www.spicymoonnyc.com/locations",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:15.999Z",
+    "checkedAt": "2026-12-16T04:46:06.748Z",
     "verifiedAt": null,
     "menuVerifiedAt": null,
     "status": "unavailable",
@@ -1088,8 +1108,8 @@
     "neighborhood": "Staten Island",
     "source": "https://madlovebeer.com/",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:16.333Z",
-    "verifiedAt": "2026-12-15T07:41:16.333Z",
+    "checkedAt": "2026-12-16T04:46:07.080Z",
+    "verifiedAt": "2026-12-16T04:46:07.080Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1110,8 +1130,8 @@
     "neighborhood": "Queens",
     "source": "https://www.adaptbeerco.com/meet-the-founders",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:16.621Z",
-    "verifiedAt": "2026-12-15T07:41:16.621Z",
+    "checkedAt": "2026-12-16T04:46:07.402Z",
+    "verifiedAt": "2026-12-16T04:46:07.402Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1135,8 +1155,8 @@
     "addressEvidence": "1535 Decatur Street",
     "displayAddress": "1535 Decatur Street, Ridgewood, Queens, NY 11385",
     "hoursEvidence": "QUEENS: Wed.-Friday: 5pm-11pmSaturday: 1pm-12amSunday: 1pm-10pm",
-    "checkedAt": "2026-12-15T07:41:17.120Z",
-    "verifiedAt": "2026-12-15T07:41:17.120Z",
+    "checkedAt": "2026-12-16T04:46:07.972Z",
+    "verifiedAt": "2026-12-16T04:46:07.972Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1157,8 +1177,8 @@
     "neighborhood": "Queens",
     "source": "https://www.focalpoint.beer",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:17.259Z",
-    "verifiedAt": "2026-12-15T07:41:17.259Z",
+    "checkedAt": "2026-12-16T04:46:08.309Z",
+    "verifiedAt": "2026-12-16T04:46:08.309Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1179,7 +1199,7 @@
     "neighborhood": "Queens",
     "source": "https://rockawaybrewco.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:17.599Z",
+    "checkedAt": "2026-12-16T04:46:08.952Z",
     "verifiedAt": null,
     "menuVerifiedAt": null,
     "status": "unavailable",
@@ -1201,7 +1221,7 @@
     "neighborhood": "Queens",
     "source": "https://singlecut.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:24.164Z",
+    "checkedAt": "2026-12-16T04:46:15.308Z",
     "verifiedAt": null,
     "menuVerifiedAt": null,
     "status": "unavailable",
@@ -1223,8 +1243,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.18thwardbrewing.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:24.310Z",
-    "verifiedAt": "2026-12-15T07:41:24.310Z",
+    "checkedAt": "2026-12-16T04:46:15.570Z",
+    "verifiedAt": "2026-12-16T04:46:15.570Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1245,8 +1265,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.backhomebeer.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:24.474Z",
-    "verifiedAt": "2026-12-15T07:41:24.474Z",
+    "checkedAt": "2026-12-16T04:46:15.881Z",
+    "verifiedAt": "2026-12-16T04:46:15.881Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1270,7 +1290,7 @@
     "addressEvidence": "1 Wythe Ave",
     "displayAddress": "1 Wythe Avenue, Brooklyn, NY 11249",
     "hoursEvidence": "Our Williamsburg home is temporarily closed while we get everything into place at 1 Wythe Ave.",
-    "checkedAt": "2026-12-15T07:41:24.819Z",
+    "checkedAt": "2026-12-16T04:46:16.681Z",
     "verifiedAt": "2026-12-06T18:44:53.265Z",
     "menuVerifiedAt": null,
     "status": "unavailable",
@@ -1292,8 +1312,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.brooklynkura.com?gclid=CjwKCAjw5MOlBhBTEiwAAJ8e1tFTQS3SlSWYo_ocVkFdWTc8RHDg60sJFysbiRqKJPfcW116IcLa5xoCMSwQAvD_BwE",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:30.972Z",
-    "verifiedAt": "2026-12-15T07:41:30.972Z",
+    "checkedAt": "2026-12-16T04:46:23.048Z",
+    "verifiedAt": "2026-12-16T04:46:23.048Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1314,8 +1334,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://lovedykebeer.com#",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:31.243Z",
-    "verifiedAt": "2026-12-15T07:41:31.243Z",
+    "checkedAt": "2026-12-16T04:46:23.413Z",
+    "verifiedAt": "2026-12-16T04:46:23.413Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1339,9 +1359,9 @@
     "addressEvidence": "545 Johnson Ave",
     "displayAddress": "545 Johnson Avenue, Brooklyn, NY 11237",
     "hoursEvidence": "Mon & Tue Closed Wed & Thu 4 - 11pm Friday 2pm - midnight Saturday 12pm - midnight Sunday 12pm -10pm",
-    "checkedAt": "2026-12-15T07:41:32.903Z",
-    "verifiedAt": "2026-12-15T07:41:32.903Z",
-    "menuVerifiedAt": "2026-12-15T07:41:32.903Z",
+    "checkedAt": "2026-12-16T04:46:25.581Z",
+    "verifiedAt": "2026-12-16T04:46:25.581Z",
+    "menuVerifiedAt": "2026-12-16T04:46:25.581Z",
     "status": "verified",
     "image": "https://eckhartbeer.com/wp-content/uploads/2025/12/eckhart_web-prev-1-scaled.jpg",
     "beers": [
@@ -1420,8 +1440,8 @@
     "addressEvidence": "52 34th St",
     "displayAddress": "52 34th Street, Brooklyn, NY 11232",
     "hoursEvidence": "Tue-Thur 1pm-9pm Fri 1pm-10pm Sat noon-10pm Sun noon-9pm Monday closed except for holidays",
-    "checkedAt": "2026-12-15T07:44:01.479Z",
-    "verifiedAt": "2026-12-15T07:44:01.479Z",
+    "checkedAt": "2026-12-16T04:49:03.113Z",
+    "verifiedAt": "2026-12-16T04:49:03.113Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1434,7 +1454,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.endlesslifebrewing.com/",
     "description": "Endless Life now makes and pours its beers at Gun Hill Publick House in Industry City.",
-    "browserVerifiedAt": "2026-12-15T07:44:01.479Z",
+    "browserVerifiedAt": "2026-12-16T04:49:03.113Z",
     "detailEvidence": "https://www.endlesslifebrewing.com/"
   },
   {
@@ -1444,7 +1464,7 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.farm.one/brew-lab",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:33.293Z",
+    "checkedAt": "2026-12-16T04:46:26.245Z",
     "verifiedAt": null,
     "menuVerifiedAt": null,
     "status": "unavailable",
@@ -1466,8 +1486,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://fiveboroughs.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:39.336Z",
-    "verifiedAt": "2026-12-15T07:41:39.336Z",
+    "checkedAt": "2026-12-16T04:46:32.385Z",
+    "verifiedAt": "2026-12-16T04:46:32.385Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1491,8 +1511,8 @@
     "addressEvidence": "574 President Street",
     "displayAddress": "574 President Street, Brooklyn, NY 11215",
     "hoursEvidence": "Mondays: Closed Tuesday-Thursday: 10am - 10pm Friday & Saturday: 12pm - 11pm Sunday: 12pm - 8pm",
-    "checkedAt": "2026-12-15T07:44:21.584Z",
-    "verifiedAt": "2026-12-15T07:44:21.584Z",
+    "checkedAt": "2026-12-16T04:49:23.427Z",
+    "verifiedAt": "2026-12-16T04:49:23.427Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1505,7 +1525,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://foreverhomebrewing.com/?srsltid=AfmBOopsFUD9BVtzrm1rdygAlnYIxvm4gsHI4QiLPjOcenjcOSSZSNWu",
     "description": "A New York farm brewery, microbrewery, and homebrewing shop sharing one location. Published hours are the shared shop hours; confirm taproom service before visiting.",
-    "browserVerifiedAt": "2026-12-15T07:44:21.584Z",
+    "browserVerifiedAt": "2026-12-16T04:49:23.427Z",
     "detailEvidence": "https://foreverhomebrewing.com/?srsltid=AfmBOopsFUD9BVtzrm1rdygAlnYIxvm4gsHI4QiLPjOcenjcOSSZSNWu"
   },
   {
@@ -1517,9 +1537,9 @@
     "directorySource": "https://www.nycbrewed.com/breweries",
     "addressEvidence": "52 34th Street",
     "displayAddress": "52 34th Street, Brooklyn, NY 11232",
-    "checkedAt": "2026-12-15T07:44:25.576Z",
-    "verifiedAt": "2026-12-15T07:44:25.576Z",
-    "menuVerifiedAt": "2026-12-15T07:46:05.615Z",
+    "checkedAt": "2026-12-16T04:49:27.423Z",
+    "verifiedAt": "2026-12-16T04:49:27.423Z",
+    "menuVerifiedAt": "2026-12-16T04:51:09.996Z",
     "status": "verified",
     "image": null,
     "beers": [
@@ -1602,7 +1622,7 @@
     "contentChecksum": "7061e72ec981529a3d665231bb8ee755e7c43f1bb87eb7b27c9fd19a95794ca7",
     "menuSource": "https://www.gunhillpublickhouse.com/drinks-menu",
     "description": "Gun Hill’s Brooklyn Publick House in Industry City; the brewery confirms it is no longer based in the Bronx.",
-    "browserVerifiedAt": "2026-12-15T07:44:25.576Z",
+    "browserVerifiedAt": "2026-12-16T04:49:27.423Z",
     "detailEvidence": "https://www.gunhillbrewing.com/"
   },
   {
@@ -1612,8 +1632,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.katosakeworks.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:39.908Z",
-    "verifiedAt": "2026-12-15T07:41:39.908Z",
+    "checkedAt": "2026-12-16T04:46:33.536Z",
+    "verifiedAt": "2026-12-16T04:46:33.536Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1634,8 +1654,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.kegandlanternbrooklyn.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:40.069Z",
-    "verifiedAt": "2026-12-15T07:41:40.069Z",
+    "checkedAt": "2026-12-16T04:46:33.900Z",
+    "verifiedAt": "2026-12-16T04:46:33.900Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://images.getbento.com/accounts/cf863db0e243bac78adbc3504006eb47/media/images/36769KL_1.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=EDEDF1&pad=100",
@@ -1656,7 +1676,7 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.kcbcbeer.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:40.304Z",
+    "checkedAt": "2026-12-16T04:46:34.080Z",
     "verifiedAt": null,
     "menuVerifiedAt": null,
     "status": "unavailable",
@@ -1678,8 +1698,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://momentumbrew.com/",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:46.427Z",
-    "verifiedAt": "2026-12-15T07:41:46.427Z",
+    "checkedAt": "2026-12-16T04:46:40.313Z",
+    "verifiedAt": "2026-12-16T04:46:40.313Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1703,8 +1723,8 @@
     "addressEvidence": "8 WILSON AVE",
     "displayAddress": "8 Wilson Avenue, Brooklyn, NY 11237",
     "hoursEvidence": "HOURS: 11 -11 DAILY",
-    "checkedAt": "2026-12-15T07:44:43.131Z",
-    "verifiedAt": "2026-12-15T07:44:43.131Z",
+    "checkedAt": "2026-12-16T04:49:45.049Z",
+    "verifiedAt": "2026-12-16T04:49:45.049Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1717,7 +1737,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://niteglowbeer.com/pages/locations",
     "description": "An all-day brewery taproom at 8 Wilson Avenue.",
-    "browserVerifiedAt": "2026-12-15T07:44:43.131Z",
+    "browserVerifiedAt": "2026-12-16T04:49:45.049Z",
     "detailEvidence": "https://niteglowbeer.com/pages/locations"
   },
   {
@@ -1727,8 +1747,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://noirbrewing.com/",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:47.030Z",
-    "verifiedAt": "2026-12-15T07:41:47.030Z",
+    "checkedAt": "2026-12-16T04:46:41.187Z",
+    "verifiedAt": "2026-12-16T04:46:41.187Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1749,7 +1769,7 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.randolphbeer.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:47.616Z",
+    "checkedAt": "2026-12-16T04:46:44.819Z",
     "verifiedAt": null,
     "menuVerifiedAt": null,
     "status": "unavailable",
@@ -1774,8 +1794,8 @@
     "addressEvidence": "245 S 1st St",
     "displayAddress": "245 South 1st Street, Brooklyn, NY 11211",
     "hoursEvidence": "Monday | 3–11 PM Tuesday | 3–11 PM Wednesday | 3–11 PM Thursday | 3–11 PM Friday | 3 PM–12 AM Saturday | 1 PM–12 AM Sunday | 1–9 PM",
-    "checkedAt": "2026-12-15T07:44:57.274Z",
-    "verifiedAt": "2026-12-15T07:44:57.274Z",
+    "checkedAt": "2026-12-16T04:49:59.791Z",
+    "verifiedAt": "2026-12-16T04:49:59.791Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://images.squarespace-cdn.com/content/v1/66b2828fc6f9774940383b6b/c221b8a8-f451-4c9c-9636-e90150b6fc9f/RTB+Logo-01.png?format=1500w",
@@ -1788,7 +1808,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.roundtablebrewery.com/brooklyn",
     "description": "A Williamsburg taproom featuring traditional and mixed-fermentation beers. Its public beer menu does not consistently label serving format, so it is not treated as a verified draft list.",
-    "browserVerifiedAt": "2026-12-15T07:44:57.274Z",
+    "browserVerifiedAt": "2026-12-16T04:49:59.791Z",
     "detailEvidence": "https://www.roundtablebrewery.com/brooklyn"
   },
   {
@@ -1798,8 +1818,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://saltfieldsbrewing.com/",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:53.898Z",
-    "verifiedAt": "2026-12-15T07:41:53.898Z",
+    "checkedAt": "2026-12-16T04:46:51.643Z",
+    "verifiedAt": "2026-12-16T04:46:51.643Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://saltfieldsbrewing.com/og-image.png",
@@ -1820,8 +1840,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://sixpoint.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:54.051Z",
-    "verifiedAt": "2026-12-15T07:41:54.051Z",
+    "checkedAt": "2026-12-16T04:46:51.882Z",
+    "verifiedAt": "2026-12-16T04:46:51.882Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1842,7 +1862,7 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.circabrewing.co",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:54.331Z",
+    "checkedAt": "2026-12-16T04:46:52.516Z",
     "verifiedAt": null,
     "menuVerifiedAt": null,
     "status": "unavailable",
@@ -1851,7 +1871,7 @@
     "tapStatus": "unavailable",
     "hours": null,
     "address": null,
-    "note": "Redirect requires reviewed source URL",
+    "note": "Robots unavailable: 403",
     "parserVersion": "tapbound-2",
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.circabrewing.co",
@@ -1867,8 +1887,8 @@
     "addressEvidence": "185 VAN DYKE STREET",
     "displayAddress": "185 Van Dyke Street, Brooklyn, NY 11231",
     "hoursEvidence": "Monday-Thursday 2-10 pm Friday-Saturday 12-11 pm Sunday 12-9 pm",
-    "checkedAt": "2026-12-15T07:45:07.463Z",
-    "verifiedAt": "2026-12-15T07:45:07.463Z",
+    "checkedAt": "2026-12-16T04:50:10.292Z",
+    "verifiedAt": "2026-12-16T04:50:10.292Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://images.squarespace-cdn.com/content/v1/6406349731f96111d7d4c951/afa88bcc-d3a1-46b8-a884-c251554cef30/strong+rope.png?format=1500w",
@@ -1881,7 +1901,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.strongropebrewery.com/taproom",
     "description": "Waterfront Red Hook brewery and patio using New York State ingredients. Its former Gowanus taproom closed March 28, 2026. Closed October 16, 2026 for a private event.",
-    "browserVerifiedAt": "2026-12-15T07:45:07.463Z",
+    "browserVerifiedAt": "2026-12-16T04:50:10.292Z",
     "detailEvidence": "https://www.strongropebrewery.com/taproom"
   },
   {
@@ -1891,8 +1911,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.taleabeer.com",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:55.284Z",
-    "verifiedAt": "2026-12-15T07:41:55.284Z",
+    "checkedAt": "2026-12-16T04:46:53.570Z",
+    "verifiedAt": "2026-12-16T04:46:53.570Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1913,8 +1933,8 @@
     "neighborhood": "Brooklyn",
     "source": "https://www.thetestbrewery.com/",
     "directorySource": "https://www.nycbrewed.com/breweries",
-    "checkedAt": "2026-12-15T07:41:55.534Z",
-    "verifiedAt": "2026-12-15T07:41:55.534Z",
+    "checkedAt": "2026-12-16T04:46:53.929Z",
+    "verifiedAt": "2026-12-16T04:46:53.929Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": null,
@@ -1937,8 +1957,8 @@
     "addressEvidence": "545 President St",
     "displayAddress": "545 President Street, Brooklyn, NY",
     "hoursEvidence": "mon-tue: 2pm-10pm wed-thu: 12pm-10pm fri-sat: 12pm-12am sun: 12pm-8pm",
-    "checkedAt": "2026-12-15T07:42:39.499Z",
-    "verifiedAt": "2026-12-15T07:42:39.499Z",
+    "checkedAt": "2026-12-16T04:47:37.719Z",
+    "verifiedAt": "2026-12-16T04:47:37.719Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://freight.cargo.site/w/1200/i/F1856499129424979032945058861447/Taproom_BK_02.jpg",
@@ -1951,7 +1971,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://finbackbrewery.com/spaces",
     "description": "Pilot brewing, in-house Halftone spirits, coffee roasting, and Dumpling Up Asian pub food. Published beer menus are dated 7/9 without a confirmed year; current draft availability is unverified.",
-    "browserVerifiedAt": "2026-12-15T07:42:39.499Z",
+    "browserVerifiedAt": "2026-12-16T04:47:37.719Z",
     "detailEvidence": "https://finbackbrewery.com/spaces"
   },
   {
@@ -1963,8 +1983,8 @@
     "addressEvidence": "29-37 41st Ave",
     "displayAddress": "29-37 41st Avenue, Long Island City, NY",
     "hoursEvidence": "mon-wed: 3pm-10pm thu: 12pm-10pm fri-sat: 12pm-12am sun: 12pm-8pm",
-    "checkedAt": "2026-12-15T07:42:39.499Z",
-    "verifiedAt": "2026-12-15T07:42:39.499Z",
+    "checkedAt": "2026-12-16T04:47:37.719Z",
+    "verifiedAt": "2026-12-16T04:47:37.719Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://freight.cargo.site/w/1200/i/F1856499129424979032945058861447/Taproom_BK_02.jpg",
@@ -1977,7 +1997,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://finbackbrewery.com/spaces",
     "description": "A mixed-culture fermentation studio with natural wines, cocktails, and Dumpling Up LIC. Published beer menus are dated 7/9 without a confirmed year; current draft availability is unverified.",
-    "browserVerifiedAt": "2026-12-15T07:42:39.499Z",
+    "browserVerifiedAt": "2026-12-16T04:47:37.719Z",
     "detailEvidence": "https://finbackbrewery.com/spaces"
   },
   {
@@ -1989,9 +2009,9 @@
     "addressEvidence": "43 Main St",
     "displayAddress": "43 Main Street, Brooklyn, NY 11201",
     "hoursEvidence": "Monday 12pm – 11pm Tuesday 12pm – 11pm Wednesday 12pm – 11pm Thursday 12pm – 11pm Friday 12pm – 1am Saturday 12pm – 1am Sunday 12pm – 10pm",
-    "checkedAt": "2026-12-15T07:45:17.118Z",
-    "verifiedAt": "2026-12-15T07:45:17.118Z",
-    "menuVerifiedAt": "2026-12-15T07:45:17.118Z",
+    "checkedAt": "2026-12-16T04:50:20.230Z",
+    "verifiedAt": "2026-12-16T04:50:20.230Z",
+    "menuVerifiedAt": "2026-12-16T04:50:20.230Z",
     "status": "verified",
     "image": "https://cooler-images.arryved.com/evil-twin-brewing-nyc/DSC03743.jpg?width=2048&height=2048",
     "beers": [
@@ -2092,14 +2112,14 @@
       }
     ],
     "tapStatus": "verified",
-    "hours": "Monday 12pm – 11pm Tuesday 12pm – 11pm Wednesday 12pm – 11pm Thursday 12pm – 11pm Friday 12pm – 1am Saturday 12pm – 1am Sunday 12pm – 10pm",
+    "hours": null,
     "address": "43 Main Street, Brooklyn, NY 11201",
     "note": "Verified from the rendered, location-specific draft menu with Playwright. Packaged drinks are excluded.",
     "parserVersion": "tapbound-browser-3",
     "contentChecksum": "6ceccb869c21c7b9e3fe26700098a774a75127399382e4b6885f8265e38d187b",
     "menuSource": "https://eviltwin.nyc/location/dumbo-taproom/",
     "description": null,
-    "browserVerifiedAt": "2026-12-15T07:45:17.118Z",
+    "browserVerifiedAt": "2026-12-16T04:50:20.230Z",
     "detailEvidence": "https://eviltwin.nyc/location/dumbo-taproom/"
   },
   {
@@ -2111,8 +2131,8 @@
     "addressEvidence": "97 Nassau Ave",
     "displayAddress": "97 Nassau Avenue, Brooklyn, NY 11222",
     "hoursEvidence": "Sunday: 11:00 AM – 2:00 AM Monday: 11:00 AM – 2:00 AM Tuesday: 11:00 AM – 2:00 AM Wednesday: 11:00 AM – 2:00 AM Thursday: 11:00 AM – 2:00 AM Friday: 11:00 AM – 4:00 AM Saturday: 11:00 AM – 4:00 AM",
-    "checkedAt": "2026-12-15T07:45:20.817Z",
-    "verifiedAt": "2026-12-15T07:45:20.817Z",
+    "checkedAt": "2026-12-16T04:50:24.125Z",
+    "verifiedAt": "2026-12-16T04:50:24.125Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://images.getbento.com/accounts/cf863db0e243bac78adbc3504006eb47/media/MmMtaizJQA2KnwwhIPR8_Keg_Lantern_Greenpoint_3375.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&h=600",
@@ -2125,7 +2145,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.kegandlanternbrooklyn.com/location/the-keg-and-lantern-greenpoint/",
     "description": "Neighborhood brewpub with food and rotating draft beer.",
-    "browserVerifiedAt": "2026-12-15T07:45:20.817Z",
+    "browserVerifiedAt": "2026-12-16T04:50:24.125Z",
     "detailEvidence": "https://www.kegandlanternbrooklyn.com/location/the-keg-and-lantern-greenpoint/"
   },
   {
@@ -2137,8 +2157,8 @@
     "addressEvidence": "104 South 4th St",
     "displayAddress": "104 South 4th Street, Brooklyn, NY 11249",
     "hoursEvidence": "Sunday: 11:00 AM – 12:00 AM Monday: 12:00 PM – 12:00 AM Tuesday: 3:00 PM – 12:00 AM Wednesday: 3:00 PM – 12:00 AM Thursday: 3:00 PM – 12:00 AM Friday: 12:00 PM – 2:00 AM Saturday: 11:00 AM – 2:00 AM",
-    "checkedAt": "2026-12-15T07:45:24.411Z",
-    "verifiedAt": "2026-12-15T07:45:24.411Z",
+    "checkedAt": "2026-12-16T04:50:27.717Z",
+    "verifiedAt": "2026-12-16T04:50:27.717Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://images.getbento.com/accounts/cf863db0e243bac78adbc3504006eb47/media/images/88390image_6483441_4.JPG?w=1200&fit=crop&auto=compress,format&cs=origin&h=600",
@@ -2151,7 +2171,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.kegandlanternbrooklyn.com/location/southside-williamsburg/",
     "description": "Neighborhood brewpub with food and rotating draft beer.",
-    "browserVerifiedAt": "2026-12-15T07:45:24.411Z",
+    "browserVerifiedAt": "2026-12-16T04:50:27.717Z",
     "detailEvidence": "https://www.kegandlanternbrooklyn.com/location/southside-williamsburg/"
   },
   {
@@ -2163,8 +2183,8 @@
     "addressEvidence": "29 7th Ave S",
     "displayAddress": "29 7th Avenue South, New York, NY 10014",
     "hoursEvidence": "Monday: CLOSED Tuesday through Thursday 12:00 PM – 12:00 AM Friday & Saturday 12:00 PM – 1:00 AM Sunday: 12:00 PM – 10:00 PM",
-    "checkedAt": "2026-12-15T07:45:28.068Z",
-    "verifiedAt": "2026-12-15T07:45:28.068Z",
+    "checkedAt": "2026-12-16T04:50:31.252Z",
+    "verifiedAt": "2026-12-16T04:50:31.252Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://images.getbento.com/accounts/cf863db0e243bac78adbc3504006eb47/media/images/66660DSC03232.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&h=600",
@@ -2177,7 +2197,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.kegandlanternbrooklyn.com/location/west-village/",
     "description": "Neighborhood brewpub with food and rotating draft beer.",
-    "browserVerifiedAt": "2026-12-15T07:45:28.068Z",
+    "browserVerifiedAt": "2026-12-16T04:50:31.252Z",
     "detailEvidence": "https://www.kegandlanternbrooklyn.com/location/west-village/"
   },
   {
@@ -2188,8 +2208,8 @@
     "source": "https://www.kegandlanternbrooklyn.com/location/the-keg-and-lantern-red-hook/",
     "addressEvidence": "158 Beard St",
     "displayAddress": "158 Beard Street, Brooklyn, NY 11231",
-    "checkedAt": "2026-12-15T07:45:31.670Z",
-    "verifiedAt": "2026-12-15T07:45:31.670Z",
+    "checkedAt": "2026-12-16T04:50:34.881Z",
+    "verifiedAt": "2026-12-16T04:50:34.881Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://images.getbento.com/accounts/cf863db0e243bac78adbc3504006eb47/media/2fPPyQiVQe6Eb0Jdv4GD_Keg_Lantern_RedHook_3275.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&h=600",
@@ -2202,7 +2222,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.kegandlanternbrooklyn.com/location/the-keg-and-lantern-red-hook/",
     "description": "Red Hook brewpub with food specials and published kitchen hours.",
-    "browserVerifiedAt": "2026-12-15T07:45:31.670Z",
+    "browserVerifiedAt": "2026-12-16T04:50:34.881Z",
     "detailEvidence": "https://www.kegandlanternbrooklyn.com/location/the-keg-and-lantern-red-hook/"
   },
   {
@@ -2214,8 +2234,8 @@
     "addressEvidence": "87 RICHARDSON STREET",
     "displayAddress": "87 Richardson Street, Brooklyn, NY 11211",
     "hoursEvidence": "MONDAY-WEDNESDAY 10AM-9PM THURSDAY-SATURDAY 10AM-10PM SUNDAY: 11AM - 9PM",
-    "checkedAt": "2026-12-15T07:45:35.258Z",
-    "verifiedAt": "2026-12-15T07:45:35.258Z",
+    "checkedAt": "2026-12-16T04:50:38.483Z",
+    "verifiedAt": "2026-12-16T04:50:38.483Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://www.taleabeer.com/cdn/shop/files/Full_Taproom_2.jpg?crop=center&height=640&v=1744904064&width=640",
@@ -2228,7 +2248,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.taleabeer.com/pages/visit-us",
     "description": "TALEA taproom with beer, wine, cocktails, and food. Published opening hours may include coffee service before beer service.",
-    "browserVerifiedAt": "2026-12-15T07:45:35.258Z",
+    "browserVerifiedAt": "2026-12-16T04:50:38.483Z",
     "detailEvidence": "https://www.taleabeer.com/pages/visit-us"
   },
   {
@@ -2240,8 +2260,8 @@
     "addressEvidence": "441 AMSTERDAM AVENUE",
     "displayAddress": "441 Amsterdam Avenue, New York, NY 10024",
     "hoursEvidence": "MONDAY- WEDNESDAY: 10AM-10PM THURSDAY: 10AM-11PM FIRDAY-SATURDAY: 10AM-12AM",
-    "checkedAt": "2026-12-15T07:45:35.258Z",
-    "verifiedAt": "2026-12-15T07:45:35.258Z",
+    "checkedAt": "2026-12-16T04:50:38.483Z",
+    "verifiedAt": "2026-12-16T04:50:38.483Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://www.taleabeer.com/cdn/shop/files/Full_Taproom_2.jpg?crop=center&height=640&v=1744904064&width=640",
@@ -2254,7 +2274,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.taleabeer.com/pages/visit-us",
     "description": "TALEA taproom with beer, wine, cocktails, and food. Published opening hours may include coffee service before beer service.",
-    "browserVerifiedAt": "2026-12-15T07:45:35.258Z",
+    "browserVerifiedAt": "2026-12-16T04:50:38.483Z",
     "detailEvidence": "https://www.taleabeer.com/pages/visit-us"
   },
   {
@@ -2266,8 +2286,8 @@
     "addressEvidence": "61 BERGEN STREET",
     "displayAddress": "61 Bergen Street, Brooklyn, NY 11201",
     "hoursEvidence": "MONDAY- THURSDAY 10AM-10PM FRIDAY 10AM-11PM SATURDAY: 11AM - 11PM SUNDAY: 11AM - 9PM",
-    "checkedAt": "2026-12-15T07:45:35.258Z",
-    "verifiedAt": "2026-12-15T07:45:35.258Z",
+    "checkedAt": "2026-12-16T04:50:38.483Z",
+    "verifiedAt": "2026-12-16T04:50:38.483Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://www.taleabeer.com/cdn/shop/files/Full_Taproom_2.jpg?crop=center&height=640&v=1744904064&width=640",
@@ -2280,7 +2300,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.taleabeer.com/pages/visit-us",
     "description": "TALEA taproom with beer, wine, cocktails, and food. Published opening hours may include coffee service before beer service.",
-    "browserVerifiedAt": "2026-12-15T07:45:35.258Z",
+    "browserVerifiedAt": "2026-12-16T04:50:38.483Z",
     "detailEvidence": "https://www.taleabeer.com/pages/visit-us"
   },
   {
@@ -2292,8 +2312,8 @@
     "addressEvidence": "102 CHRISTOPHER STREET",
     "displayAddress": "102 Christopher Street, New York, NY 10014",
     "hoursEvidence": "MONDAY - THURSDAY: 12PM - 10PM FRIDAY & SATURDAY: 12PM - 12AM SUNDAY: 12PM - 10PM",
-    "checkedAt": "2026-12-15T07:45:35.258Z",
-    "verifiedAt": "2026-12-15T07:45:35.258Z",
+    "checkedAt": "2026-12-16T04:50:38.483Z",
+    "verifiedAt": "2026-12-16T04:50:38.483Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://www.taleabeer.com/cdn/shop/files/Full_Taproom_2.jpg?crop=center&height=640&v=1744904064&width=640",
@@ -2306,7 +2326,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.taleabeer.com/pages/visit-us",
     "description": "TALEA taproom with beer, wine, cocktails, and food. Published opening hours may include coffee service before beer service.",
-    "browserVerifiedAt": "2026-12-15T07:45:35.258Z",
+    "browserVerifiedAt": "2026-12-16T04:50:38.483Z",
     "detailEvidence": "https://www.taleabeer.com/pages/visit-us"
   },
   {
@@ -2318,8 +2338,8 @@
     "addressEvidence": "22 WEST 40TH STREET",
     "displayAddress": "22 West 40th Street, New York, NY 10018",
     "hoursEvidence": "MONDAY & TUESDAY: 7:30AM - 9PM WEDNESDAY & THURSDAY: 7:30AM - 10PM FRIDAY: 7:30AM - 9PM SATURDAY: 7:30AM - 9PM SUNDAY: 7:30AM - 8PM",
-    "checkedAt": "2026-12-15T07:45:35.258Z",
-    "verifiedAt": "2026-12-15T07:45:35.258Z",
+    "checkedAt": "2026-12-16T04:50:38.483Z",
+    "verifiedAt": "2026-12-16T04:50:38.483Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://www.taleabeer.com/cdn/shop/files/Full_Taproom_2.jpg?crop=center&height=640&v=1744904064&width=640",
@@ -2332,7 +2352,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.taleabeer.com/pages/visit-us",
     "description": "TALEA taproom with beer, wine, cocktails, and food. Published opening hours may include coffee service before beer service.",
-    "browserVerifiedAt": "2026-12-15T07:45:35.258Z",
+    "browserVerifiedAt": "2026-12-16T04:50:38.483Z",
     "detailEvidence": "https://www.taleabeer.com/pages/visit-us"
   },
   {
@@ -2344,8 +2364,8 @@
     "addressEvidence": "160 W 32ND STREET",
     "displayAddress": "160 West 32nd Street, New York, NY 10001",
     "hoursEvidence": "MONDAY - SATURDAY: 3PM - 9PM",
-    "checkedAt": "2026-12-15T07:45:35.258Z",
-    "verifiedAt": "2026-12-15T07:45:35.258Z",
+    "checkedAt": "2026-12-16T04:50:38.483Z",
+    "verifiedAt": "2026-12-16T04:50:38.483Z",
     "menuVerifiedAt": null,
     "status": "verified",
     "image": "https://www.taleabeer.com/cdn/shop/files/Full_Taproom_2.jpg?crop=center&height=640&v=1744904064&width=640",
@@ -2358,7 +2378,7 @@
     "contentChecksum": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "menuSource": "https://www.taleabeer.com/pages/visit-us",
     "description": "TALEA taproom with beer, wine, cocktails, and food. Published opening hours may include coffee service before beer service.",
-    "browserVerifiedAt": "2026-12-15T07:45:35.258Z",
+    "browserVerifiedAt": "2026-12-16T04:50:38.483Z",
     "detailEvidence": "https://www.taleabeer.com/pages/visit-us"
   }
 ]
