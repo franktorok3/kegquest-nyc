@@ -88,7 +88,7 @@
       "pets": null,
       "accessibility": null
     },
-    "amenitiesCheckedAt": "2026-12-16T04:47:33.196Z",
+    "amenitiesCheckedAt": "2026-12-16T20:05:45.547Z",
     "amenitiesSource": "https://threesbrewing.com/pages/gowanus",
     "breweryId": "threes"
   },
@@ -134,7 +134,7 @@
       "accessibility": null
     },
     "breweryId": "finback",
-    "amenitiesCheckedAt": "2026-12-16T04:47:37.719Z",
+    "amenitiesCheckedAt": "2026-12-16T20:05:49.844Z",
     "amenitiesSource": "https://finbackbrewery.com/spaces"
   },
   "other-half-rockefeller": {
@@ -227,7 +227,7 @@
       "accessibility": null
     },
     "breweryId": "fifth-hammer",
-    "amenitiesCheckedAt": "2026-12-16T04:47:54.272Z",
+    "amenitiesCheckedAt": "2026-12-16T20:06:05.996Z",
     "amenitiesSource": "https://www.fifthhammerbrewing.com/"
   },
   "evil-twin": {
@@ -235,7 +235,36 @@
     "timeZone": "America/New_York",
     "visitable": true,
     "visitStatus": "taproom",
-    "schedule": null,
+    "schedule": [
+      [
+        720,
+        1320
+      ],
+      [
+        960,
+        1260
+      ],
+      [
+        960,
+        1260
+      ],
+      [
+        960,
+        1260
+      ],
+      [
+        960,
+        1260
+      ],
+      [
+        720,
+        1440
+      ],
+      [
+        720,
+        1440
+      ]
+    ],
     "hoursEvidence": "Monday 4pm – 9pm Tuesday 4pm – 9pm Wednesday 4pm – 9pm Thursday 4pm – 9pm Friday 12pm – 12am Saturday 12pm – 12am Sunday 12pm – 10pm",
     "exceptions": [],
     "amenities": {
@@ -246,7 +275,7 @@
       "accessibility": null
     },
     "breweryId": "evil-twin",
-    "amenitiesCheckedAt": "2026-12-16T04:47:58.354Z",
+    "amenitiesCheckedAt": "2026-12-16T20:06:09.914Z",
     "amenitiesSource": "https://eviltwin.nyc/location/ridgewood-taproom/"
   },
   "grimm": {
@@ -254,7 +283,36 @@
     "timeZone": "America/New_York",
     "visitable": true,
     "visitStatus": "taproom",
-    "schedule": null,
+    "schedule": [
+      [
+        720,
+        1200
+      ],
+      [
+        840,
+        1320
+      ],
+      [
+        840,
+        1320
+      ],
+      [
+        840,
+        1320
+      ],
+      [
+        840,
+        1320
+      ],
+      [
+        720,
+        1440
+      ],
+      [
+        720,
+        1440
+      ]
+    ],
     "hoursEvidence": "Monday 2pm – 10pm Tuesday 2pm – 10pm Wednesday 2pm – 10pm Thursday 2pm – 10pm Friday 12pm – 12am Saturday 12pm – 12am Sunday 12pm – 8pm",
     "exceptions": [],
     "amenities": {
@@ -265,7 +323,7 @@
       "accessibility": null
     },
     "breweryId": "grimm",
-    "amenitiesCheckedAt": "2026-12-16T04:48:02.728Z",
+    "amenitiesCheckedAt": "2026-12-16T20:06:14.332Z",
     "amenitiesSource": "https://grimmales.com/location/taproom/"
   },
   "wild-east": {
@@ -313,7 +371,7 @@
       "accessibility": null
     },
     "breweryId": "wild-east",
-    "amenitiesCheckedAt": "2026-12-16T04:48:06.908Z",
+    "amenitiesCheckedAt": "2026-12-16T20:06:18.620Z",
     "amenitiesSource": "https://www.wildeastbrewing.com/"
   },
   "kills-boro": {
@@ -358,7 +416,7 @@
       "accessibility": null
     },
     "breweryId": "kills-boro",
-    "amenitiesCheckedAt": "2026-12-16T04:48:11.307Z",
+    "amenitiesCheckedAt": "2026-12-16T20:06:22.723Z",
     "amenitiesSource": "https://killsboro.com/"
   },
   "bridgeandtunnelbrewery": {
@@ -471,7 +529,7 @@
       "accessibility": null
     },
     "breweryId": "foreverhomebrewing",
-    "amenitiesCheckedAt": "2026-12-16T04:49:23.427Z",
+    "amenitiesCheckedAt": "2026-12-16T20:07:36.274Z",
     "amenitiesSource": "https://foreverhomebrewing.com/?srsltid=AfmBOopsFUD9BVtzrm1rdygAlnYIxvm4gsHI4QiLPjOcenjcOSSZSNWu"
   },
   "bronx-brewery": {
@@ -531,7 +589,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Monday: Closed Tuesday: Closed Wednesday: 5PM - 11PM Thursday: 12PM – 12AM Friday: 12PM – 12AM Saturday: 12PM – 12AM Sunday: 12PM – 8 PM",
-    "amenitiesCheckedAt": "2026-12-16T04:47:41.974Z",
+    "amenitiesCheckedAt": "2026-12-16T20:05:54.036Z",
     "amenitiesSource": "https://flagshipbrewery.nyc/tap-room-2/"
   },
   "finback-brooklyn": {
@@ -579,7 +637,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "mon-tue: 2pm-10pm wed-thu: 12pm-10pm fri-sat: 12pm-12am sun: 12pm-8pm",
-    "amenitiesCheckedAt": "2026-12-16T04:47:37.719Z",
+    "amenitiesCheckedAt": "2026-12-16T20:05:49.844Z",
     "amenitiesSource": "https://finbackbrewery.com/spaces"
   },
   "finback-lic": {
@@ -627,13 +685,42 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "mon-wed: 3pm-10pm thu: 12pm-10pm fri-sat: 12pm-12am sun: 12pm-8pm",
-    "amenitiesCheckedAt": "2026-12-16T04:47:37.719Z",
+    "amenitiesCheckedAt": "2026-12-16T20:05:49.844Z",
     "amenitiesSource": "https://finbackbrewery.com/spaces"
   },
   "evil-twin-dumbo": {
     "cityId": "nyc",
     "timeZone": "America/New_York",
-    "schedule": null,
+    "schedule": [
+      [
+        720,
+        1320
+      ],
+      [
+        720,
+        1380
+      ],
+      [
+        720,
+        1380
+      ],
+      [
+        720,
+        1380
+      ],
+      [
+        720,
+        1380
+      ],
+      [
+        720,
+        1500
+      ],
+      [
+        720,
+        1500
+      ]
+    ],
     "exceptions": [],
     "amenities": {
       "food": null,
@@ -646,7 +733,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Monday 12pm – 11pm Tuesday 12pm – 11pm Wednesday 12pm – 11pm Thursday 12pm – 11pm Friday 12pm – 1am Saturday 12pm – 1am Sunday 12pm – 10pm",
-    "amenitiesCheckedAt": "2026-12-16T04:50:20.230Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:36.427Z",
     "amenitiesSource": "https://eviltwin.nyc/location/dumbo-taproom/"
   },
   "simplebrewingcompany": {
@@ -685,7 +772,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Monday Closed Tuesday Closed Wednesday Closed Thursday 4:00pm - 10:00pm Friday 4:00pm - 10:00pm Saturday 2:00pm - 8:00pm Sunday 2:00pm - 8:00pm",
-    "amenitiesCheckedAt": "2026-12-16T04:48:23.127Z",
+    "amenitiesCheckedAt": "2026-12-16T20:06:34.679Z",
     "amenitiesSource": "https://www.simplebrewingcompany.org/"
   },
   "endlesslifebrewing": {
@@ -730,7 +817,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Tue-Thur 1pm-9pm Fri 1pm-10pm Sat noon-10pm Sun noon-9pm Monday closed except for holidays",
-    "amenitiesCheckedAt": "2026-12-16T04:49:03.113Z",
+    "amenitiesCheckedAt": "2026-12-16T20:07:15.729Z",
     "amenitiesSource": "https://www.endlesslifebrewing.com/"
   },
   "gunhillbrewing": {
@@ -748,7 +835,7 @@
     "breweryId": "gunhillbrewing",
     "visitable": true,
     "visitStatus": "taproom",
-    "amenitiesCheckedAt": "2026-12-16T04:49:27.423Z",
+    "amenitiesCheckedAt": "2026-12-16T20:07:40.465Z",
     "amenitiesSource": "https://www.gunhillbrewing.com/"
   },
   "niteglowbeer": {
@@ -767,7 +854,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "HOURS: 11 -11 DAILY",
-    "amenitiesCheckedAt": "2026-12-16T04:49:45.049Z",
+    "amenitiesCheckedAt": "2026-12-16T20:07:58.688Z",
     "amenitiesSource": "https://niteglowbeer.com/pages/locations"
   },
   "roundtablebrewery": {
@@ -815,7 +902,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Monday | 3–11 PM Tuesday | 3–11 PM Wednesday | 3–11 PM Thursday | 3–11 PM Friday | 3 PM–12 AM Saturday | 1 PM–12 AM Sunday | 1–9 PM",
-    "amenitiesCheckedAt": "2026-12-16T04:49:59.791Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:15.786Z",
     "amenitiesSource": "https://www.roundtablebrewery.com/brooklyn"
   },
   "keg-the-keg-and-lantern-greenpoint": {
@@ -863,7 +950,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Sunday: 11:00 AM – 2:00 AM Monday: 11:00 AM – 2:00 AM Tuesday: 11:00 AM – 2:00 AM Wednesday: 11:00 AM – 2:00 AM Thursday: 11:00 AM – 2:00 AM Friday: 11:00 AM – 4:00 AM Saturday: 11:00 AM – 4:00 AM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:24.125Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:40.308Z",
     "amenitiesSource": "https://www.kegandlanternbrooklyn.com/location/the-keg-and-lantern-greenpoint/"
   },
   "keg-southside-williamsburg": {
@@ -911,7 +998,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Sunday: 11:00 AM – 12:00 AM Monday: 12:00 PM – 12:00 AM Tuesday: 3:00 PM – 12:00 AM Wednesday: 3:00 PM – 12:00 AM Thursday: 3:00 PM – 12:00 AM Friday: 12:00 PM – 2:00 AM Saturday: 11:00 AM – 2:00 AM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:27.717Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:44.023Z",
     "amenitiesSource": "https://www.kegandlanternbrooklyn.com/location/southside-williamsburg/"
   },
   "keg-west-village": {
@@ -956,7 +1043,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Monday: CLOSED Tuesday through Thursday 12:00 PM – 12:00 AM Friday & Saturday 12:00 PM – 1:00 AM Sunday: 12:00 PM – 10:00 PM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:31.252Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:47.596Z",
     "amenitiesSource": "https://www.kegandlanternbrooklyn.com/location/west-village/"
   },
   "keg-the-keg-and-lantern-red-hook": {
@@ -974,7 +1061,7 @@
     "breweryId": "keg-and-lantern",
     "visitable": true,
     "visitStatus": "taproom",
-    "amenitiesCheckedAt": "2026-12-16T04:50:34.881Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:51.179Z",
     "amenitiesSource": "https://www.kegandlanternbrooklyn.com/location/the-keg-and-lantern-red-hook/"
   },
   "talea-williamsburg": {
@@ -993,7 +1080,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "MONDAY-WEDNESDAY 10AM-9PM THURSDAY-SATURDAY 10AM-10PM SUNDAY: 11AM - 9PM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:38.483Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:54.745Z",
     "amenitiesSource": "https://www.taleabeer.com/pages/visit-us"
   },
   "talea-upper-west-side": {
@@ -1012,7 +1099,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "MONDAY- WEDNESDAY: 10AM-10PM THURSDAY: 10AM-11PM FIRDAY-SATURDAY: 10AM-12AM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:38.483Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:54.745Z",
     "amenitiesSource": "https://www.taleabeer.com/pages/visit-us"
   },
   "talea-cobble-hill": {
@@ -1031,7 +1118,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "MONDAY- THURSDAY 10AM-10PM FRIDAY 10AM-11PM SATURDAY: 11AM - 11PM SUNDAY: 11AM - 9PM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:38.483Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:54.745Z",
     "amenitiesSource": "https://www.taleabeer.com/pages/visit-us"
   },
   "talea-west-village": {
@@ -1050,7 +1137,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "MONDAY - THURSDAY: 12PM - 10PM FRIDAY & SATURDAY: 12PM - 12AM SUNDAY: 12PM - 10PM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:38.483Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:54.745Z",
     "amenitiesSource": "https://www.taleabeer.com/pages/visit-us"
   },
   "talea-bryant-park": {
@@ -1069,7 +1156,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "MONDAY & TUESDAY: 7:30AM - 9PM WEDNESDAY & THURSDAY: 7:30AM - 10PM FRIDAY: 7:30AM - 9PM SATURDAY: 7:30AM - 9PM SUNDAY: 7:30AM - 8PM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:38.483Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:54.745Z",
     "amenitiesSource": "https://www.taleabeer.com/pages/visit-us"
   },
   "talea-penn-district": {
@@ -1088,7 +1175,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "MONDAY - SATURDAY: 3PM - 9PM",
-    "amenitiesCheckedAt": "2026-12-16T04:50:38.483Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:54.745Z",
     "amenitiesSource": "https://www.taleabeer.com/pages/visit-us"
   },
   "strongropebrewery": {
@@ -1112,7 +1199,7 @@
     "visitable": true,
     "visitStatus": "taproom",
     "hoursEvidence": "Monday-Thursday 2-10 pm Friday-Saturday 12-11 pm Sunday 12-9 pm",
-    "amenitiesCheckedAt": "2026-12-16T04:50:10.292Z",
+    "amenitiesCheckedAt": "2026-12-16T20:08:26.592Z",
     "amenitiesSource": "https://www.strongropebrewery.com/taproom"
   }
 }
