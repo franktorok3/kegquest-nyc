@@ -2,7 +2,7 @@
   "other-half-centre": {
     "source": "https://otherhalfbrewing.com/location/centre-street/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-19T15:29:16.930Z",
+    "checkedAt": "2026-12-20T15:42:13.083Z",
     "beers": {
       "double citra daydream": {
         "firstSeen": "2026-10-15T22:36:31.264Z",
@@ -441,7 +441,7 @@
   "other-half-rockefeller": {
     "source": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-19T15:29:19.573Z",
+    "checkedAt": "2026-12-20T15:42:16.538Z",
     "beers": {
       "snaps": {
         "firstSeen": "2026-10-15T22:36:33.470Z",
@@ -878,13 +878,25 @@
       "triple mylar daydream": {
         "firstSeen": "2026-12-19T15:29:19.573Z",
         "kind": "addition"
+      },
+      "fates": {
+        "firstSeen": "2026-12-20T15:42:16.538Z",
+        "kind": "addition"
+      },
+      "enhance your mind": {
+        "firstSeen": "2026-12-20T15:42:16.538Z",
+        "kind": "addition"
+      },
+      "spumoni pony": {
+        "firstSeen": "2026-12-20T15:42:16.538Z",
+        "kind": "addition"
       }
     }
   },
   "eckhartbeer": {
     "source": "https://eckhartbeer.com/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-19T15:29:40.946Z",
+    "checkedAt": "2026-12-20T15:42:41.571Z",
     "beers": {
       "helles lager": {
         "firstSeen": "2026-10-15T22:36:40.044Z",
@@ -951,7 +963,7 @@
   "threes-gowanus": {
     "source": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-19T15:34:43.957Z",
+    "checkedAt": "2026-12-20T15:47:27.772Z",
     "beers": {
       "threes + cellarmaker grey area": {
         "firstSeen": "2026-10-15T23:16:51.643Z",
@@ -1068,13 +1080,29 @@
       "threes the long game": {
         "firstSeen": "2026-12-08T22:03:16.585Z",
         "kind": "addition"
+      },
+      "threes capacity for wonder": {
+        "firstSeen": "2026-12-20T15:47:27.772Z",
+        "kind": "addition"
+      },
+      "threes good on paper": {
+        "firstSeen": "2026-12-20T15:47:27.772Z",
+        "kind": "addition"
+      },
+      "threes nothing is forever (widow jane bourbon barrel aged)": {
+        "firstSeen": "2026-12-20T15:47:27.772Z",
+        "kind": "addition"
+      },
+      "threes there you are": {
+        "firstSeen": "2026-12-20T15:47:27.772Z",
+        "kind": "addition"
       }
     }
   },
   "flagship": {
     "source": "https://flagshipbrewery.nyc/taproom-draft-list/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-19T15:34:23.432Z",
+    "checkedAt": "2026-12-20T15:47:07.196Z",
     "beers": {
       "flagship + porterhouse wolf hound nitro": {
         "firstSeen": "2026-10-15T23:14:05.463Z",
@@ -1204,7 +1232,7 @@
   "evil-twin": {
     "source": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-19T15:31:23.526Z",
+    "checkedAt": "2026-12-20T15:44:11.563Z",
     "beers": {
       "tgi oktober ’26": {
         "firstSeen": "2026-10-15T23:14:36.944Z",
@@ -1419,7 +1447,7 @@
   "grimm": {
     "source": "https://grimmales.com/location/taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-19T15:31:27.392Z",
+    "checkedAt": "2026-12-20T15:44:15.483Z",
     "beers": {
       "grimm weisse": {
         "firstSeen": "2026-10-15T23:14:42.903Z",
@@ -1552,13 +1580,25 @@
       "the sound of leaving earth": {
         "firstSeen": "2026-12-13T02:02:50.408Z",
         "kind": "addition"
+      },
+      "magnetic compass": {
+        "firstSeen": "2026-12-20T15:44:15.483Z",
+        "kind": "addition"
+      },
+      "love is everywhere": {
+        "firstSeen": "2026-12-20T15:44:15.483Z",
+        "kind": "addition"
+      },
+      "air knife": {
+        "firstSeen": "2026-12-20T15:44:15.483Z",
+        "kind": "addition"
       }
     }
   },
   "kills-boro": {
     "source": "https://killsboro.com/online-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-19T15:34:31.636Z",
+    "checkedAt": "2026-12-20T15:47:15.293Z",
     "beers": {
       "protect ya' czech": {
         "firstSeen": "2026-10-15T23:14:45.429Z",
@@ -1639,13 +1679,521 @@
       "crown of care: chocolate, marshmallow, graham cracker": {
         "firstSeen": "2026-12-03T12:43:02.709Z",
         "kind": "addition"
+      },
+      "house": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "caesar": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "farro": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "mushroom": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "grilled cheese": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "chicken breast": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "meatball": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "spicy italian": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "prosciutto di parma": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "skirt steak": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "crab salad": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "oysters": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "shrimp cocktail": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "red - sq.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "heirloom tomato": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "street corn": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "hot pepperoni": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "red - rnd.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "white": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "pepperoni": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "sausage": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "soppressata": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "anchovy": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "butternut squash": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "harvest": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "fall crostini": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "eggplant marrow": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "spaghetti": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "lamb shank": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "sword fish": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "tomato": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "beets": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "white anchovies": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "crostini": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "meatballs": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "calamari": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "crab cakes": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "octopus": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "fusilli": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "rigatoni": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "pork chop": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "branzino 800g": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "chicken rigatoni": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "spaghetti branzino": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "ny strip": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "brussel sprouts": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "potatoes": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "broccolini": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "gran feast": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "bacon or sausage": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "breakfast potatoes": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "vanilla gelato": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "affogato": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "bread pudding": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "cookie": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "espresso": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "double espresso": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "americano": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "macchiato": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "cappuccino": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "cortado": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "latte": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "tea": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "lavender bliss": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "game, set, matcha": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "spicy, not spicy": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "italian american margarita": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "broken airplane": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "white negroni": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "maple old fashioned": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "nitro espresso martini": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "tropical fantasy (n/a)": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "hugo spritz": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "coco lime spritz": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "lychee spritz": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "aperol spritz": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "prosecco": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "white wine": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "rosé": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "red wine": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2024 planet oregon rosé": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "pietraluce franciacorta rosé": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "salmon brut champagne": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2022 anthony road riesling": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2021 putzenhof sauvignon blanc": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2022 failla chardonnay": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2024 la spinetta il rosé di casanova": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2020 pico maccario barbera d'asti lavignone": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2023 malabaila langhe nebbiolo": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2023 lieu dit cabernet franc": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2020 vallepicciola chianti classico riserva": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2020 podere castorani montepulciano d'abruzzo": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2021 uccelliera rapace toscana": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2022 seghesio family vineyards zinfandel": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2021 edge cabernet sauvignon": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "2018 m. marengo barolo": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "protect ya' czech tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "shadowboxin' tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "524/0 tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "humm paradiso terrestre tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "killsner tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "antipasto! tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "island vibes tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "puddle jumper tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "cheat to win tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "humble brag tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "trash talk tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "west coast at bernie's tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "crown of care: wild thai banana tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "bad woods tge": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "killsner - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "antipasto! - 6/12oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "island vibes - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "dry-ish - 6/12oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "gimme gimme strawberry lemonade - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "heavy handed - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "humble brag - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "humm paradiso terrestre - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "protect ya czech- 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "shadowboxin' - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "trash talk - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "west coast at bernie's - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "killsner - 6/4 x 16oz case": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "pxelite -4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "crown of care banana 330ml to go": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "crown of care mallormars 330ml to go": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
+      },
+      "people's line - 4/16oz.": {
+        "firstSeen": "2026-12-20T15:47:15.293Z",
+        "kind": "addition"
       }
     }
   },
   "gunhillbrewing": {
     "source": "https://www.gunhillpublickhouse.com/drinks-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-19T15:34:39.556Z",
+    "checkedAt": "2026-12-20T15:47:23.441Z",
     "beers": {
       "gun hill ipa": {
         "firstSeen": "2026-10-15T23:16:06.761Z",
@@ -1728,7 +2276,7 @@
   "evil-twin-dumbo": {
     "source": "https://eviltwin.nyc/location/dumbo-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-19T15:33:49.603Z",
+    "checkedAt": "2026-12-20T15:46:33.785Z",
     "beers": {
       "greenhouse west coast pils conditioned on american oak foudre": {
         "firstSeen": "2026-10-15T23:14:40.647Z",
