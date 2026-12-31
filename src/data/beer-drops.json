@@ -2,7 +2,7 @@
   "other-half-centre": {
     "source": "https://otherhalfbrewing.com/location/centre-street/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-30T17:41:33.752Z",
+    "checkedAt": "2026-12-31T17:55:04.563Z",
     "beers": {
       "double citra daydream": {
         "firstSeen": "2026-10-15T22:36:31.264Z",
@@ -493,7 +493,7 @@
   "other-half-rockefeller": {
     "source": "https://otherhalfbrewing.com/location/rockefeller-center/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-30T17:41:36.579Z",
+    "checkedAt": "2026-12-31T17:55:05.971Z",
     "beers": {
       "snaps": {
         "firstSeen": "2026-10-15T22:36:33.470Z",
@@ -962,13 +962,49 @@
       "pils": {
         "firstSeen": "2026-12-30T17:41:36.579Z",
         "kind": "addition"
+      },
+      "industry plant (batch 4) (december 2026)": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
+      },
+      "tdh dankers hill": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
+      },
+      "green state of mind": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
+      },
+      "experimental jet set (freaky friday)": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
+      },
+      "heart of dankness": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
+      },
+      "pacific power": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
+      },
+      "multichorus": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
+      },
+      "gimme, gimme strawberry lemonade": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
+      },
+      "macaroon delight": {
+        "firstSeen": "2026-12-31T17:55:05.971Z",
+        "kind": "addition"
       }
     }
   },
   "eckhartbeer": {
     "source": "https://eckhartbeer.com/",
     "parser": "tapbound-2",
-    "checkedAt": "2026-12-30T17:42:00.614Z",
+    "checkedAt": "2026-12-31T17:55:26.453Z",
     "beers": {
       "helles lager": {
         "firstSeen": "2026-10-15T22:36:40.044Z",
@@ -1035,7 +1071,7 @@
   "threes-gowanus": {
     "source": "https://www.beermenus.com/places/18430-threes-brewing-gowanus",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-30T17:46:57.871Z",
+    "checkedAt": "2026-12-31T18:00:06.874Z",
     "beers": {
       "threes + cellarmaker grey area": {
         "firstSeen": "2026-10-15T23:16:51.643Z",
@@ -1174,7 +1210,7 @@
   "flagship": {
     "source": "https://flagshipbrewery.nyc/taproom-draft-list/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-30T17:46:37.522Z",
+    "checkedAt": "2026-12-31T17:59:47.528Z",
     "beers": {
       "flagship + porterhouse wolf hound nitro": {
         "firstSeen": "2026-10-15T23:14:05.463Z",
@@ -1304,7 +1340,7 @@
   "evil-twin": {
     "source": "https://eviltwin.nyc/location/ridgewood-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-30T17:43:34.783Z",
+    "checkedAt": "2026-12-31T17:56:56.664Z",
     "beers": {
       "tgi oktober ’26": {
         "firstSeen": "2026-10-15T23:14:36.944Z",
@@ -1523,7 +1559,7 @@
   "grimm": {
     "source": "https://grimmales.com/location/taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-30T17:43:39.000Z",
+    "checkedAt": "2026-12-31T17:57:00.466Z",
     "beers": {
       "grimm weisse": {
         "firstSeen": "2026-10-15T23:14:42.903Z",
@@ -1678,7 +1714,7 @@
   "kills-boro": {
     "source": "https://killsboro.com/online-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-30T17:46:45.567Z",
+    "checkedAt": "2026-12-31T17:59:55.203Z",
     "beers": {
       "protect ya' czech": {
         "firstSeen": "2026-10-15T23:14:45.429Z",
@@ -2281,7 +2317,7 @@
   "gunhillbrewing": {
     "source": "https://www.gunhillpublickhouse.com/drinks-menu",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-30T17:46:53.548Z",
+    "checkedAt": "2026-12-31T18:00:02.768Z",
     "beers": {
       "gun hill ipa": {
         "firstSeen": "2026-10-15T23:16:06.761Z",
@@ -2364,7 +2400,7 @@
   "evil-twin-dumbo": {
     "source": "https://eviltwin.nyc/location/dumbo-taproom/",
     "parser": "tapbound-browser-3",
-    "checkedAt": "2026-12-30T17:46:03.465Z",
+    "checkedAt": "2026-12-31T17:59:13.464Z",
     "beers": {
       "greenhouse west coast pils conditioned on american oak foudre": {
         "firstSeen": "2026-10-15T23:14:40.647Z",
@@ -2560,6 +2596,14 @@
       },
       "freezer fresh sundae - peanut butter cup": {
         "firstSeen": "2026-12-18T16:19:43.592Z",
+        "kind": "addition"
+      },
+      "the anti-ipa is having a moment": {
+        "firstSeen": "2026-12-31T17:59:13.464Z",
+        "kind": "addition"
+      },
+      "love at first spice": {
+        "firstSeen": "2026-12-31T17:59:13.464Z",
         "kind": "addition"
       }
     }
