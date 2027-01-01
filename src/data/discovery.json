@@ -1,12 +1,12 @@
 {
   "source": "https://www.nycbrewed.com/breweries",
-  "checkedAt": "2026-12-02T09:22:00.962Z",
+  "checkedAt": "2027-01-01T19:00:09.583Z",
   "status": "review_required",
   "note": "Untrusted outbound directory links; review brewery identity, location and official source before promotion. Nothing is automatically added to the crawler or public catalog.",
   "candidates": [
     {
-      "name": "BLOCKTOBERFEST 2026",
-      "url": "https://www.eventbrite.com/e/blocktoberfest-2026-tickets-1994375320270?aff=oddtdtcreator"
+      "name": "2027 Winter Passport Card!",
+      "url": "https://nyc-brewers-guild.square.site/product/2027-winter-passport-card/FGFRTHD7Y5HABW4WETA72FRZ?cs=true&cst=custom"
     },
     {
       "name": "we VOW 3RD PARTY REPORTING",
